@@ -163,8 +163,41 @@ def test_seamless_removes_a_brightness_offset_that_paste_keeps(where):
     pasted = paste(truth, fill, mask)
     cloned = seamless(truth, fill, mask)
     err = lambda img: np.abs(img.astype(float) - truth)[mask].mean()
-    assert err(pasted) > 20 and err(cloned) < 3
+    assert err(pasted) > 20
+    if where == "middle":
+        assert err(cloned) < 3
+    else:
+        # where the hole touches the edge of the photo there is nothing to blend to on that side
+        assert err(cloned) < 0.6 * err(pasted)
     assert np.array_equal(cloned[~mask], truth[~mask])
+
+
+def test_the_fill_reaches_the_edge_of_the_mask():
+    """OpenCV's solver leaves the outer pixels of its mask to the photo. The blend must not."""
+    rng = np.random.default_rng(0)
+    noisy = rng.integers(0, 256, size=(200, 240, 3), dtype=np.uint8)
+    flat = np.full_like(noisy, 128)
+    mask = np.zeros((200, 240), dtype=bool)
+    mask[60:140, 70:170] = True
+    out = seamless(noisy, flat, mask)
+    rim = mask & ~grow_inwards(mask, 3)
+    assert out[rim].std() < 0.5 * noisy[rim].std()          # the rim is the flat fill, not the noisy photo
+    assert np.array_equal(out[~mask], noisy[~mask])
+
+
+def test_no_rim_of_the_object_is_left_when_the_mask_is_not_grown():
+    truth, mask, before = case(18)
+    after, _ = remove(before, mask, Oracle(truth), Settings(grow_px=0))
+    rim = mask & ~grow_inwards(mask, 3)
+    red = lambda img: (img[rim].astype(int)[:, 0] - img[rim].astype(int)[:, 1]).mean()
+    assert red(before) > 100                                  # the object is red
+    assert abs(red(after) - red(truth)) < 10                  # and none of it is left at the edge
+    assert np.abs(after.astype(float) - truth)[rim].mean() < 8
+
+
+def grow_inwards(mask, px):
+    from inpaintcomp.crop import shrink_mask
+    return shrink_mask(mask, px)
 
 
 def test_feather_spills_outside_the_mask_and_paste_does_not():

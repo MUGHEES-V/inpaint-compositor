@@ -37,7 +37,7 @@ LIMIT_PX = 500_000
 #                centre of the detail picture)
 REMOVALS = {
     "room-a.jpg": ("a vase of flowers on a table", [(1366, 1030, 235, 180), (1380, 1390, 175, 260)], (1380, 1300)),
-    "room-d.jpg": ("a tray with two jars on a table", [(3074, 2180, 225, 160)], (3074, 2180)),
+    "room-d.jpg": ("a tray with two jars on a table", [(3074, 2195, 230, 180)], (3074, 2195)),
 }
 DETAIL = (520, 400)   # width and height of the detail, in photo pixels
 

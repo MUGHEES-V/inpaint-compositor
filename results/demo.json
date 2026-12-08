@@ -23,7 +23,7 @@
     },
     "pixels_changed_outside_hole": 14017,
     "fine_detail_in_hole": 2.358,
-    "seconds": 1.83
+    "seconds": 1.91
    },
    "crop_pasted": {
     "model_scale": 0.4815,
@@ -38,14 +38,14 @@
    "this_pipeline": {
     "model_scale": 0.4815,
     "seam": {
-     "mean": 1.64,
-     "p95": 5.383,
+     "mean": 1.755,
+     "p95": 4.435,
      "pixels": 2016
     },
     "pixels_changed_outside_hole": 0,
-    "fine_detail_in_hole": 4.423,
-    "seconds": 3.281,
-    "seconds_model": 1.202,
+    "fine_detail_in_hole": 4.215,
+    "seconds": 3.415,
+    "seconds_model": 1.426,
     "colour": {
      "how": "ring-to-ring",
      "target": {
@@ -82,78 +82,78 @@
   "room-d.jpg": {
    "removed": "a tray with two jars on a table",
    "photo_megapixels": 10.06,
-   "hole_pixels": 120935,
+   "hole_pixels": 138357,
    "crop": [
-    2611,
-    1781,
-    3539,
-    2581
+    2595,
+    1770,
+    3555,
+    2586
    ],
-   "crop_megapixels": 0.742,
+   "crop_megapixels": 0.783,
    "old_way": {
     "model_scale": 0.2229,
     "seam": {
-     "mean": 1.041,
-     "p95": 2.59,
-     "pixels": 1136
+     "mean": 0.982,
+     "p95": 2.431,
+     "pixels": 1200
     },
-    "pixels_changed_outside_hole": 5563,
-    "fine_detail_in_hole": 1.521,
-    "seconds": 1.41
+    "pixels_changed_outside_hole": 6037,
+    "fine_detail_in_hole": 1.489,
+    "seconds": 1.39
    },
    "crop_pasted": {
-    "model_scale": 0.8103,
+    "model_scale": 0.7833,
     "seam": {
-     "mean": 1.379,
-     "p95": 2.915,
-     "pixels": 1136
+     "mean": 1.335,
+     "p95": 2.805,
+     "pixels": 1200
     },
     "pixels_changed_outside_hole": 0,
-    "fine_detail_in_hole": 3.405
+    "fine_detail_in_hole": 3.343
    },
    "this_pipeline": {
-    "model_scale": 0.8103,
+    "model_scale": 0.7833,
     "seam": {
-     "mean": 1.192,
-     "p95": 2.887,
-     "pixels": 1136
+     "mean": 1.236,
+     "p95": 2.813,
+     "pixels": 1200
     },
     "pixels_changed_outside_hole": 0,
-    "fine_detail_in_hole": 3.598,
-    "seconds": 1.941,
-    "seconds_model": 1.134,
+    "fine_detail_in_hole": 3.34,
+    "seconds": 1.946,
+    "seconds_model": 1.154,
     "colour": {
      "how": "ring-to-ring",
      "target": {
       "mean_lab": [
-       35.477,
-       6.222,
-       4.106
+       34.877,
+       6.437,
+       4.488
       ],
       "spread_lab": [
-       9.798,
-       2.061,
-       4.587
+       9.844,
+       2.08,
+       4.588
       ],
-      "pixels": 32440
+      "pixels": 34244
      },
      "source": {
       "mean_lab": [
-       35.479,
-       6.221,
-       4.106
+       34.878,
+       6.436,
+       4.49
       ],
       "spread_lab": [
-       9.762,
-       2.045,
-       4.58
+       9.805,
+       2.06,
+       4.578
       ],
-      "pixels": 32440
+      "pixels": 34244
      },
      "applied": true
     }
    },
-   "fine_detail_around_hole": 7.791
+   "fine_detail_around_hole": 7.75
   }
  }
 }

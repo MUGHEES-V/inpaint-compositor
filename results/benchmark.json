@@ -87,23 +87,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.073,
-     "error": 1.377,
-     "sharpness": 0.671,
+     "seam": 3.939,
+     "error": 1.457,
+     "sharpness": 0.651,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.141,
-     "error": 1.095,
-     "sharpness": 0.733,
+     "seam": 4.341,
+     "error": 1.222,
+     "sharpness": 0.717,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.061,
-     "error": 0.858,
-     "sharpness": 0.725,
+     "seam": 4.066,
+     "error": 0.888,
+     "sharpness": 0.709,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -152,23 +152,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.352,
-     "error": 3.475,
-     "sharpness": 0.446,
+     "seam": 4.16,
+     "error": 3.668,
+     "sharpness": 0.407,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.144,
-     "error": 1.616,
-     "sharpness": 0.542,
+     "seam": 4.285,
+     "error": 1.748,
+     "sharpness": 0.509,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.068,
-     "error": 1.408,
-     "sharpness": 0.535,
+     "seam": 3.965,
+     "error": 1.466,
+     "sharpness": 0.501,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -217,23 +217,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.726,
-     "error": 5.565,
-     "sharpness": 0.349,
+     "seam": 4.497,
+     "error": 5.897,
+     "sharpness": 0.307,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.113,
-     "error": 1.96,
-     "sharpness": 0.413,
+     "seam": 3.982,
+     "error": 2.055,
+     "sharpness": 0.364,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.049,
-     "error": 1.969,
-     "sharpness": 0.412,
+     "seam": 3.805,
+     "error": 2.055,
+     "sharpness": 0.364,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -282,23 +282,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.562,
-     "error": 1.351,
-     "sharpness": 0.733,
+     "seam": 2.449,
+     "error": 1.515,
+     "sharpness": 0.699,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.53,
-     "error": 1.31,
-     "sharpness": 0.816,
+     "seam": 2.616,
+     "error": 1.422,
+     "sharpness": 0.795,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.568,
-     "error": 0.942,
-     "sharpness": 0.8,
+     "seam": 2.585,
+     "error": 1.02,
+     "sharpness": 0.775,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -347,23 +347,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.734,
-     "error": 3.232,
-     "sharpness": 0.547,
+     "seam": 2.574,
+     "error": 3.665,
+     "sharpness": 0.481,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.503,
-     "error": 1.581,
-     "sharpness": 0.66,
+     "seam": 2.48,
+     "error": 1.71,
+     "sharpness": 0.615,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.531,
-     "error": 1.177,
-     "sharpness": 0.647,
+     "seam": 2.472,
+     "error": 1.284,
+     "sharpness": 0.6,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -412,23 +412,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.992,
-     "error": 5.144,
-     "sharpness": 0.459,
+     "seam": 2.941,
+     "error": 5.895,
+     "sharpness": 0.389,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.481,
-     "error": 1.872,
-     "sharpness": 0.54,
+     "seam": 2.309,
+     "error": 2.071,
+     "sharpness": 0.475,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.481,
-     "error": 1.599,
-     "sharpness": 0.533,
+     "seam": 2.344,
+     "error": 1.813,
+     "sharpness": 0.467,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -477,23 +477,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.959,
-     "error": 2.369,
-     "sharpness": 0.68,
+     "seam": 2.887,
+     "error": 2.509,
+     "sharpness": 0.664,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.375,
-     "error": 6.239,
-     "sharpness": 0.715,
+     "seam": 3.704,
+     "error": 6.514,
+     "sharpness": 0.701,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.038,
-     "error": 0.801,
-     "sharpness": 0.743,
+     "seam": 2.99,
+     "error": 0.827,
+     "sharpness": 0.729,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -542,23 +542,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.238,
-     "error": 6.26,
-     "sharpness": 0.468,
+     "seam": 3.354,
+     "error": 6.561,
+     "sharpness": 0.44,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.358,
-     "error": 6.192,
-     "sharpness": 0.551,
+     "seam": 3.655,
+     "error": 6.46,
+     "sharpness": 0.526,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.031,
-     "error": 1.407,
-     "sharpness": 0.564,
+     "seam": 2.932,
+     "error": 1.458,
+     "sharpness": 0.539,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -607,23 +607,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.784,
-     "error": 10.262,
-     "sharpness": 0.381,
+     "seam": 4.29,
+     "error": 10.724,
+     "sharpness": 0.364,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.333,
-     "error": 6.29,
-     "sharpness": 0.448,
+     "seam": 3.595,
+     "error": 6.551,
+     "sharpness": 0.416,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.006,
-     "error": 1.976,
-     "sharpness": 0.45,
+     "seam": 2.878,
+     "error": 2.07,
+     "sharpness": 0.416,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -672,23 +672,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.948,
-     "error": 0.573,
-     "sharpness": 0.65,
+     "seam": 1.838,
+     "error": 0.651,
+     "sharpness": 0.623,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.22,
-     "error": 2.008,
-     "sharpness": 1.169,
+     "seam": 3.043,
+     "error": 2.544,
+     "sharpness": 1.185,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.008,
-     "error": 0.622,
-     "sharpness": 0.701,
+     "seam": 1.903,
+     "error": 0.687,
+     "sharpness": 0.684,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -737,23 +737,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.966,
-     "error": 0.918,
-     "sharpness": 0.457,
+     "seam": 1.676,
+     "error": 1.212,
+     "sharpness": 0.409,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.078,
-     "error": 1.389,
-     "sharpness": 0.719,
+     "seam": 2.409,
+     "error": 1.63,
+     "sharpness": 0.703,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.018,
-     "error": 0.863,
-     "sharpness": 0.563,
+     "seam": 1.829,
+     "error": 0.95,
+     "sharpness": 0.533,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -802,23 +802,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.981,
-     "error": 1.277,
-     "sharpness": 0.391,
+     "seam": 1.535,
+     "error": 1.724,
+     "sharpness": 0.339,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.987,
-     "error": 1.122,
-     "sharpness": 0.543,
+     "seam": 1.85,
+     "error": 1.164,
+     "sharpness": 0.506,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.981,
-     "error": 1.052,
-     "sharpness": 0.507,
+     "seam": 1.716,
+     "error": 1.155,
+     "sharpness": 0.462,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -867,23 +867,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.124,
-     "error": 1.025,
-     "sharpness": 0.71,
+     "seam": 2.043,
+     "error": 1.039,
+     "sharpness": 0.687,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.108,
-     "error": 2.398,
-     "sharpness": 0.631,
+     "seam": 2.086,
+     "error": 2.449,
+     "sharpness": 0.605,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.204,
-     "error": 0.635,
-     "sharpness": 0.791,
+     "seam": 2.154,
+     "error": 0.665,
+     "sharpness": 0.776,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -932,23 +932,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.092,
-     "error": 2.311,
-     "sharpness": 0.513,
+     "seam": 1.995,
+     "error": 2.374,
+     "sharpness": 0.473,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.1,
-     "error": 2.468,
-     "sharpness": 0.516,
+     "seam": 2.065,
+     "error": 2.532,
+     "sharpness": 0.478,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.184,
-     "error": 0.844,
-     "sharpness": 0.649,
+     "seam": 2.117,
+     "error": 0.875,
+     "sharpness": 0.62,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -997,23 +997,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.116,
-     "error": 3.651,
-     "sharpness": 0.415,
+     "seam": 2.099,
+     "error": 3.749,
+     "sharpness": 0.378,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.077,
-     "error": 2.643,
-     "sharpness": 0.474,
+     "seam": 2.01,
+     "error": 2.715,
+     "sharpness": 0.435,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.154,
-     "error": 1.232,
-     "sharpness": 0.563,
+     "seam": 2.032,
+     "error": 1.283,
+     "sharpness": 0.527,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -1062,23 +1062,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.841,
-     "error": 0.708,
-     "sharpness": 0.704,
+     "seam": 1.791,
+     "error": 0.697,
+     "sharpness": 0.677,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.927,
-     "error": 0.741,
-     "sharpness": 0.819,
+     "seam": 1.932,
+     "error": 0.633,
+     "sharpness": 0.805,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.928,
-     "error": 0.607,
-     "sharpness": 0.789,
+     "seam": 1.9,
+     "error": 0.589,
+     "sharpness": 0.772,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -1127,23 +1127,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.763,
-     "error": 1.367,
-     "sharpness": 0.507,
+     "seam": 1.666,
+     "error": 1.406,
+     "sharpness": 0.456,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.913,
-     "error": 0.898,
-     "sharpness": 0.667,
+     "seam": 1.903,
+     "error": 0.851,
+     "sharpness": 0.637,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.909,
-     "error": 0.796,
-     "sharpness": 0.651,
+     "seam": 1.868,
+     "error": 0.813,
+     "sharpness": 0.618,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -1192,23 +1192,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.704,
-     "error": 2.094,
-     "sharpness": 0.416,
+     "seam": 1.657,
+     "error": 2.159,
+     "sharpness": 0.352,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.899,
-     "error": 1.178,
-     "sharpness": 0.579,
+     "seam": 1.84,
+     "error": 1.189,
+     "sharpness": 0.539,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.903,
-     "error": 1.125,
-     "sharpness": 0.576,
+     "seam": 1.833,
+     "error": 1.161,
+     "sharpness": 0.535,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -1257,23 +1257,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.492,
-     "error": 1.367,
-     "sharpness": 0.606,
+     "seam": 2.367,
+     "error": 1.399,
+     "sharpness": 0.583,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.516,
-     "error": 1.032,
-     "sharpness": 0.632,
+     "seam": 2.437,
+     "error": 1.04,
+     "sharpness": 0.612,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.545,
-     "error": 0.896,
-     "sharpness": 0.665,
+     "seam": 2.496,
+     "error": 0.923,
+     "sharpness": 0.647,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -1322,23 +1322,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.651,
-     "error": 3.284,
-     "sharpness": 0.387,
+     "seam": 2.456,
+     "error": 3.371,
+     "sharpness": 0.338,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.51,
-     "error": 1.351,
-     "sharpness": 0.455,
+     "seam": 2.337,
+     "error": 1.392,
+     "sharpness": 0.417,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.542,
-     "error": 1.309,
-     "sharpness": 0.472,
+     "seam": 2.384,
+     "error": 1.358,
+     "sharpness": 0.436,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -1387,23 +1387,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.98,
-     "error": 5.16,
-     "sharpness": 0.3,
+     "seam": 2.838,
+     "error": 5.285,
+     "sharpness": 0.235,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.48,
-     "error": 1.764,
-     "sharpness": 0.358,
+     "seam": 2.147,
+     "error": 1.839,
+     "sharpness": 0.303,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.514,
-     "error": 1.777,
-     "sharpness": 0.368,
+     "seam": 2.207,
+     "error": 1.844,
+     "sharpness": 0.316,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -1452,23 +1452,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.439,
-     "error": 2.015,
-     "sharpness": 0.649,
+     "seam": 2.436,
+     "error": 2.095,
+     "sharpness": 0.632,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.874,
-     "error": 3.861,
-     "sharpness": 0.914,
+     "seam": 3.605,
+     "error": 4.078,
+     "sharpness": 0.912,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.356,
-     "error": 0.886,
-     "sharpness": 0.709,
+     "seam": 2.323,
+     "error": 0.937,
+     "sharpness": 0.695,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -1517,23 +1517,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.892,
-     "error": 5.106,
-     "sharpness": 0.404,
+     "seam": 3.174,
+     "error": 5.308,
+     "sharpness": 0.366,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.884,
-     "error": 4.077,
-     "sharpness": 0.645,
+     "seam": 3.586,
+     "error": 4.319,
+     "sharpness": 0.63,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.329,
-     "error": 1.527,
-     "sharpness": 0.498,
+     "seam": 2.32,
+     "error": 1.603,
+     "sharpness": 0.47,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -1582,23 +1582,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.463,
-     "error": 8.268,
-     "sharpness": 0.278,
+     "seam": 4.182,
+     "error": 8.598,
+     "sharpness": 0.226,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.756,
-     "error": 3.906,
-     "sharpness": 0.422,
+     "seam": 3.181,
+     "error": 4.155,
+     "sharpness": 0.386,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.321,
-     "error": 2.395,
-     "sharpness": 0.354,
+     "seam": 2.301,
+     "error": 2.496,
+     "sharpness": 0.308,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -1647,23 +1647,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 5.273,
-     "error": 1.904,
-     "sharpness": 0.677,
+     "seam": 5.018,
+     "error": 1.995,
+     "sharpness": 0.655,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 5.442,
-     "error": 2.409,
-     "sharpness": 0.836,
+     "seam": 5.696,
+     "error": 2.506,
+     "sharpness": 0.826,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 5.278,
-     "error": 1.238,
-     "sharpness": 0.75,
+     "seam": 5.172,
+     "error": 1.27,
+     "sharpness": 0.734,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -1712,23 +1712,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 5.336,
-     "error": 4.275,
-     "sharpness": 0.419,
+     "seam": 4.877,
+     "error": 4.503,
+     "sharpness": 0.368,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 5.498,
-     "error": 3.433,
-     "sharpness": 0.599,
+     "seam": 5.623,
+     "error": 3.537,
+     "sharpness": 0.572,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 5.303,
-     "error": 2.42,
-     "sharpness": 0.533,
+     "seam": 5.011,
+     "error": 2.5,
+     "sharpness": 0.497,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -1777,23 +1777,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 5.451,
-     "error": 6.629,
-     "sharpness": 0.275,
+     "seam": 4.944,
+     "error": 7.002,
+     "sharpness": 0.192,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 5.492,
-     "error": 4.695,
-     "sharpness": 0.377,
+     "seam": 5.122,
+     "error": 4.83,
+     "sharpness": 0.319,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 5.32,
-     "error": 4.009,
-     "sharpness": 0.351,
+     "seam": 4.685,
+     "error": 4.141,
+     "sharpness": 0.285,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -1842,23 +1842,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.777,
-     "error": 1.393,
-     "sharpness": 0.688,
+     "seam": 4.516,
+     "error": 1.466,
+     "sharpness": 0.658,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.938,
-     "error": 2.189,
-     "sharpness": 0.923,
+     "seam": 5.238,
+     "error": 2.143,
+     "sharpness": 0.925,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.832,
-     "error": 0.757,
-     "sharpness": 0.736,
+     "seam": 4.712,
+     "error": 0.783,
+     "sharpness": 0.712,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -1907,23 +1907,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.816,
-     "error": 3.33,
-     "sharpness": 0.473,
+     "seam": 4.349,
+     "error": 3.58,
+     "sharpness": 0.411,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.963,
-     "error": 2.465,
-     "sharpness": 0.705,
+     "seam": 5.141,
+     "error": 2.442,
+     "sharpness": 0.687,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.852,
-     "error": 1.334,
-     "sharpness": 0.57,
+     "seam": 4.528,
+     "error": 1.386,
+     "sharpness": 0.524,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -1972,23 +1972,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 5.008,
-     "error": 5.35,
-     "sharpness": 0.356,
+     "seam": 4.449,
+     "error": 5.834,
+     "sharpness": 0.276,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.892,
-     "error": 2.631,
-     "sharpness": 0.486,
+     "seam": 4.645,
+     "error": 2.742,
+     "sharpness": 0.436,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.817,
-     "error": 2.044,
-     "sharpness": 0.431,
+     "seam": 4.224,
+     "error": 2.162,
+     "sharpness": 0.36,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -2037,23 +2037,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.844,
-     "error": 1.213,
-     "sharpness": 0.645,
+     "seam": 2.683,
+     "error": 1.247,
+     "sharpness": 0.626,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.906,
-     "error": 0.841,
-     "sharpness": 0.715,
+     "seam": 2.837,
+     "error": 0.863,
+     "sharpness": 0.701,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.904,
-     "error": 0.874,
-     "sharpness": 0.717,
+     "seam": 2.832,
+     "error": 0.895,
+     "sharpness": 0.703,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -2102,23 +2102,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.836,
-     "error": 2.772,
-     "sharpness": 0.4,
+     "seam": 2.54,
+     "error": 2.844,
+     "sharpness": 0.358,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.9,
-     "error": 1.525,
-     "sharpness": 0.513,
+     "seam": 2.74,
+     "error": 1.584,
+     "sharpness": 0.484,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.9,
-     "error": 1.518,
-     "sharpness": 0.514,
+     "seam": 2.73,
+     "error": 1.57,
+     "sharpness": 0.485,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -2167,23 +2167,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.851,
-     "error": 4.339,
-     "sharpness": 0.268,
+     "seam": 2.545,
+     "error": 4.445,
+     "sharpness": 0.203,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.884,
-     "error": 2.424,
-     "sharpness": 0.362,
+     "seam": 2.55,
+     "error": 2.499,
+     "sharpness": 0.315,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.881,
-     "error": 2.413,
-     "sharpness": 0.362,
+     "seam": 2.546,
+     "error": 2.493,
+     "sharpness": 0.315,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -2232,23 +2232,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.014,
-     "error": 1.267,
-     "sharpness": 0.61,
+     "seam": 1.961,
+     "error": 1.317,
+     "sharpness": 0.588,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.936,
-     "error": 3.101,
-     "sharpness": 0.903,
+     "seam": 3.371,
+     "error": 3.214,
+     "sharpness": 0.902,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.044,
-     "error": 0.915,
-     "sharpness": 0.665,
+     "seam": 2.032,
+     "error": 0.899,
+     "sharpness": 0.648,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -2297,23 +2297,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.381,
-     "error": 3.196,
-     "sharpness": 0.392,
+     "seam": 2.376,
+     "error": 3.3,
+     "sharpness": 0.349,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.866,
-     "error": 3.013,
-     "sharpness": 0.633,
+     "seam": 3.228,
+     "error": 3.136,
+     "sharpness": 0.616,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.024,
-     "error": 1.204,
-     "sharpness": 0.469,
+     "seam": 1.994,
+     "error": 1.228,
+     "sharpness": 0.435,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -2362,23 +2362,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.936,
-     "error": 5.158,
-     "sharpness": 0.31,
+     "seam": 3.046,
+     "error": 5.341,
+     "sharpness": 0.263,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.589,
-     "error": 2.77,
-     "sharpness": 0.466,
+     "seam": 2.831,
+     "error": 2.934,
+     "sharpness": 0.435,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.995,
-     "error": 1.52,
-     "sharpness": 0.359,
+     "seam": 1.934,
+     "error": 1.572,
+     "sharpness": 0.308,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -2427,23 +2427,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 9.609,
-     "error": 2.147,
-     "sharpness": 0.646,
+     "seam": 9.013,
+     "error": 2.454,
+     "sharpness": 0.578,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 9.709,
-     "error": 2.169,
-     "sharpness": 0.718,
+     "seam": 9.919,
+     "error": 2.494,
+     "sharpness": 0.671,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 9.622,
-     "error": 1.167,
-     "sharpness": 0.698,
+     "seam": 9.451,
+     "error": 1.293,
+     "sharpness": 0.645,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -2492,23 +2492,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 9.594,
-     "error": 5.108,
-     "sharpness": 0.473,
+     "seam": 8.304,
+     "error": 5.816,
+     "sharpness": 0.345,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 9.657,
-     "error": 2.972,
-     "sharpness": 0.564,
+     "seam": 9.576,
+     "error": 3.383,
+     "sharpness": 0.473,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 9.554,
-     "error": 2.186,
-     "sharpness": 0.55,
+     "seam": 9.086,
+     "error": 2.457,
+     "sharpness": 0.453,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -2557,23 +2557,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 9.62,
-     "error": 8.217,
-     "sharpness": 0.4,
+     "seam": 7.973,
+     "error": 9.326,
+     "sharpness": 0.243,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 9.521,
-     "error": 3.999,
-     "sharpness": 0.465,
+     "seam": 8.824,
+     "error": 4.557,
+     "sharpness": 0.332,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 9.429,
-     "error": 3.674,
-     "sharpness": 0.457,
+     "seam": 8.489,
+     "error": 4.157,
+     "sharpness": 0.319,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -2622,23 +2622,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 5.986,
-     "error": 1.772,
-     "sharpness": 0.6,
+     "seam": 5.739,
+     "error": 1.875,
+     "sharpness": 0.559,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 6.389,
-     "error": 2.694,
-     "sharpness": 0.684,
+     "seam": 6.747,
+     "error": 2.918,
+     "sharpness": 0.656,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 6.103,
-     "error": 1.008,
-     "sharpness": 0.652,
+     "seam": 6.035,
+     "error": 1.083,
+     "sharpness": 0.619,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -2687,23 +2687,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 5.894,
-     "error": 4.195,
-     "sharpness": 0.397,
+     "seam": 5.449,
+     "error": 4.432,
+     "sharpness": 0.313,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 6.381,
-     "error": 3.192,
-     "sharpness": 0.496,
+     "seam": 6.599,
+     "error": 3.431,
+     "sharpness": 0.438,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 6.106,
-     "error": 1.812,
-     "sharpness": 0.471,
+     "seam": 5.894,
+     "error": 1.947,
+     "sharpness": 0.407,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -2752,23 +2752,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 5.868,
-     "error": 6.716,
-     "sharpness": 0.315,
+     "seam": 5.453,
+     "error": 7.108,
+     "sharpness": 0.208,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 6.252,
-     "error": 3.583,
-     "sharpness": 0.393,
+     "seam": 6.137,
+     "error": 3.888,
+     "sharpness": 0.309,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 6.028,
-     "error": 2.873,
-     "sharpness": 0.375,
+     "seam": 5.571,
+     "error": 3.105,
+     "sharpness": 0.282,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -2817,23 +2817,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.624,
-     "error": 1.672,
-     "sharpness": 0.645,
+     "seam": 4.45,
+     "error": 1.795,
+     "sharpness": 0.598,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.801,
-     "error": 2.204,
-     "sharpness": 0.674,
+     "seam": 4.879,
+     "error": 2.421,
+     "sharpness": 0.632,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.664,
-     "error": 0.895,
-     "sharpness": 0.704,
+     "seam": 4.605,
+     "error": 0.914,
+     "sharpness": 0.668,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -2882,23 +2882,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.672,
-     "error": 3.988,
-     "sharpness": 0.46,
+     "seam": 4.424,
+     "error": 4.295,
+     "sharpness": 0.37,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.785,
-     "error": 2.609,
-     "sharpness": 0.538,
+     "seam": 4.777,
+     "error": 2.866,
+     "sharpness": 0.468,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.655,
-     "error": 1.621,
-     "sharpness": 0.559,
+     "seam": 4.547,
+     "error": 1.727,
+     "sharpness": 0.494,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -2947,23 +2947,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.816,
-     "error": 6.435,
-     "sharpness": 0.367,
+     "seam": 4.689,
+     "error": 6.922,
+     "sharpness": 0.253,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.755,
-     "error": 3.47,
-     "sharpness": 0.442,
+     "seam": 4.602,
+     "error": 3.746,
+     "sharpness": 0.344,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.63,
-     "error": 2.786,
-     "sharpness": 0.455,
+     "seam": 4.411,
+     "error": 3.009,
+     "sharpness": 0.362,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -3012,23 +3012,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.3,
-     "error": 1.403,
-     "sharpness": 0.638,
+     "seam": 4.057,
+     "error": 1.572,
+     "sharpness": 0.575,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.354,
-     "error": 1.408,
-     "sharpness": 0.669,
+     "seam": 4.219,
+     "error": 1.553,
+     "sharpness": 0.614,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.381,
-     "error": 1.11,
-     "sharpness": 0.693,
+     "seam": 4.227,
+     "error": 1.222,
+     "sharpness": 0.644,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -3077,23 +3077,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.28,
-     "error": 3.084,
-     "sharpness": 0.448,
+     "seam": 3.865,
+     "error": 3.488,
+     "sharpness": 0.323,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.338,
-     "error": 2.017,
-     "sharpness": 0.506,
+     "seam": 4.066,
+     "error": 2.226,
+     "sharpness": 0.405,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.347,
-     "error": 1.847,
-     "sharpness": 0.522,
+     "seam": 4.131,
+     "error": 2.067,
+     "sharpness": 0.429,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -3142,23 +3142,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.294,
-     "error": 4.785,
-     "sharpness": 0.377,
+     "seam": 3.926,
+     "error": 5.417,
+     "sharpness": 0.217,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.268,
-     "error": 2.754,
-     "sharpness": 0.416,
+     "seam": 3.827,
+     "error": 3.029,
+     "sharpness": 0.274,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.31,
-     "error": 2.722,
-     "sharpness": 0.427,
+     "seam": 3.95,
+     "error": 3.015,
+     "sharpness": 0.292,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -3207,23 +3207,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.737,
-     "error": 1.665,
-     "sharpness": 0.638,
+     "seam": 3.644,
+     "error": 1.75,
+     "sharpness": 0.604,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.865,
-     "error": 2.188,
-     "sharpness": 0.663,
+     "seam": 3.998,
+     "error": 2.343,
+     "sharpness": 0.633,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.698,
-     "error": 0.798,
-     "sharpness": 0.697,
+     "seam": 3.641,
+     "error": 0.84,
+     "sharpness": 0.67,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -3272,23 +3272,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.993,
-     "error": 4.006,
-     "sharpness": 0.44,
+     "seam": 3.951,
+     "error": 4.237,
+     "sharpness": 0.374,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.856,
-     "error": 2.483,
-     "sharpness": 0.516,
+     "seam": 3.912,
+     "error": 2.664,
+     "sharpness": 0.464,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.668,
-     "error": 1.392,
-     "sharpness": 0.537,
+     "seam": 3.558,
+     "error": 1.48,
+     "sharpness": 0.49,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -3337,23 +3337,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.357,
-     "error": 6.464,
-     "sharpness": 0.34,
+     "seam": 4.546,
+     "error": 6.841,
+     "sharpness": 0.263,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.763,
-     "error": 2.896,
-     "sharpness": 0.419,
+     "seam": 3.682,
+     "error": 3.107,
+     "sharpness": 0.348,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.665,
-     "error": 2.281,
-     "sharpness": 0.434,
+     "seam": 3.481,
+     "error": 2.424,
+     "sharpness": 0.366,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -3402,23 +3402,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 7.31,
-     "error": 2.02,
-     "sharpness": 0.616,
+     "seam": 7.035,
+     "error": 2.121,
+     "sharpness": 0.55,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 7.589,
-     "error": 1.979,
-     "sharpness": 0.691,
+     "seam": 7.836,
+     "error": 2.17,
+     "sharpness": 0.642,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 7.425,
-     "error": 1.039,
-     "sharpness": 0.662,
+     "seam": 7.324,
+     "error": 1.164,
+     "sharpness": 0.607,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -3467,23 +3467,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 7.198,
-     "error": 4.862,
-     "sharpness": 0.437,
+     "seam": 6.714,
+     "error": 5.054,
+     "sharpness": 0.308,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 7.553,
-     "error": 2.459,
-     "sharpness": 0.511,
+     "seam": 7.682,
+     "error": 2.769,
+     "sharpness": 0.416,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 7.392,
-     "error": 1.821,
-     "sharpness": 0.495,
+     "seam": 7.17,
+     "error": 2.027,
+     "sharpness": 0.392,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -3532,23 +3532,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 7.156,
-     "error": 7.797,
-     "sharpness": 0.377,
+     "seam": 6.721,
+     "error": 8.095,
+     "sharpness": 0.224,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 7.421,
-     "error": 3.197,
-     "sharpness": 0.43,
+     "seam": 7.36,
+     "error": 3.606,
+     "sharpness": 0.3,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 7.28,
-     "error": 2.822,
-     "sharpness": 0.422,
+     "seam": 6.89,
+     "error": 3.128,
+     "sharpness": 0.285,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -3597,23 +3597,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.325,
-     "error": 1.555,
-     "sharpness": 0.655,
+     "seam": 4.201,
+     "error": 1.629,
+     "sharpness": 0.637,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.422,
-     "error": 1.71,
-     "sharpness": 0.761,
+     "seam": 4.588,
+     "error": 1.756,
+     "sharpness": 0.75,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.353,
-     "error": 1.188,
-     "sharpness": 0.72,
+     "seam": 4.361,
+     "error": 1.227,
+     "sharpness": 0.707,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -3662,23 +3662,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.433,
-     "error": 3.714,
-     "sharpness": 0.409,
+     "seam": 4.202,
+     "error": 3.867,
+     "sharpness": 0.369,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.39,
-     "error": 2.284,
-     "sharpness": 0.547,
+     "seam": 4.427,
+     "error": 2.331,
+     "sharpness": 0.522,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.317,
-     "error": 1.83,
-     "sharpness": 0.521,
+     "seam": 4.198,
+     "error": 1.912,
+     "sharpness": 0.494,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -3727,23 +3727,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.63,
-     "error": 6.006,
-     "sharpness": 0.272,
+     "seam": 4.376,
+     "error": 6.224,
+     "sharpness": 0.209,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.336,
-     "error": 3.177,
-     "sharpness": 0.375,
+     "seam": 4.171,
+     "error": 3.235,
+     "sharpness": 0.331,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.256,
-     "error": 2.744,
-     "sharpness": 0.36,
+     "seam": 3.933,
+     "error": 2.823,
+     "sharpness": 0.314,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -3792,23 +3792,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 5.191,
-     "error": 1.627,
-     "sharpness": 0.622,
+     "seam": 4.692,
+     "error": 1.685,
+     "sharpness": 0.596,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 5.431,
-     "error": 1.414,
-     "sharpness": 0.825,
+     "seam": 5.792,
+     "error": 1.477,
+     "sharpness": 0.816,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 5.32,
-     "error": 1.094,
-     "sharpness": 0.717,
+     "seam": 5.226,
+     "error": 1.139,
+     "sharpness": 0.7,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -3857,23 +3857,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 5.076,
-     "error": 3.361,
-     "sharpness": 0.372,
+     "seam": 3.974,
+     "error": 3.488,
+     "sharpness": 0.31,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 5.476,
-     "error": 2.361,
-     "sharpness": 0.58,
+     "seam": 5.672,
+     "error": 2.49,
+     "sharpness": 0.552,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 5.342,
-     "error": 2.213,
-     "sharpness": 0.504,
+     "seam": 5.076,
+     "error": 2.318,
+     "sharpness": 0.466,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -3922,23 +3922,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.964,
-     "error": 4.935,
-     "sharpness": 0.255,
+     "seam": 3.383,
+     "error": 5.115,
+     "sharpness": 0.149,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 5.286,
-     "error": 3.691,
-     "sharpness": 0.325,
+     "seam": 4.548,
+     "error": 3.865,
+     "sharpness": 0.253,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 5.294,
-     "error": 3.685,
-     "sharpness": 0.326,
+     "seam": 4.572,
+     "error": 3.852,
+     "sharpness": 0.254,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -3987,23 +3987,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.505,
-     "error": 0.337,
-     "sharpness": 0.826,
+     "seam": 0.49,
+     "error": 0.344,
+     "sharpness": 0.804,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.591,
-     "error": 0.792,
-     "sharpness": 1.202,
+     "seam": 0.645,
+     "error": 0.759,
+     "sharpness": 1.209,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.555,
-     "error": 0.38,
-     "sharpness": 0.904,
+     "seam": 0.513,
+     "error": 0.405,
+     "sharpness": 0.887,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -4052,23 +4052,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.502,
-     "error": 0.552,
-     "sharpness": 0.716,
+     "seam": 0.504,
+     "error": 0.569,
+     "sharpness": 0.684,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.57,
-     "error": 0.865,
-     "sharpness": 1.131,
+     "seam": 0.634,
+     "error": 0.823,
+     "sharpness": 1.119,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.55,
-     "error": 0.49,
-     "sharpness": 0.856,
+     "seam": 0.594,
+     "error": 0.633,
+     "sharpness": 0.832,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -4117,23 +4117,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.51,
-     "error": 0.733,
-     "sharpness": 0.616,
+     "seam": 0.481,
+     "error": 0.708,
+     "sharpness": 0.572,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.523,
-     "error": 0.662,
-     "sharpness": 0.923,
+     "seam": 0.518,
+     "error": 0.677,
+     "sharpness": 0.924,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.515,
-     "error": 0.582,
-     "sharpness": 0.773,
+     "seam": 0.493,
+     "error": 0.576,
+     "sharpness": 0.737,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -4182,23 +4182,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.626,
-     "error": 1.631,
-     "sharpness": 0.696,
+     "seam": 3.472,
+     "error": 1.695,
+     "sharpness": 0.67,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.859,
-     "error": 2.567,
-     "sharpness": 0.833,
+     "seam": 4.027,
+     "error": 2.623,
+     "sharpness": 0.822,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.62,
-     "error": 1.191,
-     "sharpness": 0.744,
+     "seam": 3.583,
+     "error": 1.217,
+     "sharpness": 0.724,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -4247,23 +4247,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.958,
-     "error": 4.173,
-     "sharpness": 0.477,
+     "seam": 3.679,
+     "error": 4.374,
+     "sharpness": 0.425,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.809,
-     "error": 2.786,
-     "sharpness": 0.627,
+     "seam": 3.861,
+     "error": 2.874,
+     "sharpness": 0.596,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.573,
-     "error": 1.937,
-     "sharpness": 0.563,
+     "seam": 3.415,
+     "error": 1.953,
+     "sharpness": 0.522,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -4312,23 +4312,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.412,
-     "error": 6.823,
-     "sharpness": 0.365,
+     "seam": 4.051,
+     "error": 7.167,
+     "sharpness": 0.304,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.763,
-     "error": 3.286,
-     "sharpness": 0.473,
+     "seam": 3.577,
+     "error": 3.418,
+     "sharpness": 0.419,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.531,
-     "error": 2.589,
-     "sharpness": 0.431,
+     "seam": 3.129,
+     "error": 2.674,
+     "sharpness": 0.368,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -4377,23 +4377,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.171,
-     "error": 1.475,
-     "sharpness": 0.641,
+     "seam": 3.766,
+     "error": 1.542,
+     "sharpness": 0.619,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 5.152,
-     "error": 5.925,
-     "sharpness": 1.137,
+     "seam": 6.606,
+     "error": 6.225,
+     "sharpness": 1.145,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.21,
-     "error": 0.93,
-     "sharpness": 0.728,
+     "seam": 4.065,
+     "error": 0.957,
+     "sharpness": 0.713,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -4442,23 +4442,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.199,
-     "error": 3.221,
-     "sharpness": 0.385,
+     "seam": 3.331,
+     "error": 3.408,
+     "sharpness": 0.329,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.877,
-     "error": 4.778,
-     "sharpness": 0.661,
+     "seam": 5.366,
+     "error": 5.059,
+     "sharpness": 0.641,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.225,
-     "error": 1.815,
-     "sharpness": 0.508,
+     "seam": 3.826,
+     "error": 1.87,
+     "sharpness": 0.472,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -4507,23 +4507,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.274,
-     "error": 4.902,
-     "sharpness": 0.256,
+     "seam": 3.071,
+     "error": 5.198,
+     "sharpness": 0.159,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.485,
-     "error": 4.361,
-     "sharpness": 0.339,
+     "seam": 3.885,
+     "error": 4.635,
+     "sharpness": 0.273,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.225,
-     "error": 2.973,
-     "sharpness": 0.332,
+     "seam": 3.373,
+     "error": 3.054,
+     "sharpness": 0.265,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -4572,23 +4572,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.561,
-     "error": 1.498,
-     "sharpness": 0.654,
+     "seam": 4.337,
+     "error": 1.572,
+     "sharpness": 0.593,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.742,
-     "error": 5.28,
-     "sharpness": 0.901,
+     "seam": 5.741,
+     "error": 5.542,
+     "sharpness": 0.888,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.554,
-     "error": 1.099,
-     "sharpness": 0.707,
+     "seam": 4.456,
+     "error": 1.138,
+     "sharpness": 0.657,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -4637,23 +4637,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.71,
-     "error": 3.693,
-     "sharpness": 0.454,
+     "seam": 4.298,
+     "error": 3.885,
+     "sharpness": 0.33,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.686,
-     "error": 5.163,
-     "sharpness": 0.645,
+     "seam": 5.451,
+     "error": 5.443,
+     "sharpness": 0.588,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.529,
-     "error": 1.726,
-     "sharpness": 0.525,
+     "seam": 4.302,
+     "error": 1.812,
+     "sharpness": 0.428,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -4702,23 +4702,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.897,
-     "error": 6.037,
-     "sharpness": 0.371,
+     "seam": 4.473,
+     "error": 6.37,
+     "sharpness": 0.211,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.45,
-     "error": 3.973,
-     "sharpness": 0.451,
+     "seam": 4.648,
+     "error": 4.178,
+     "sharpness": 0.333,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.471,
-     "error": 2.551,
-     "sharpness": 0.415,
+     "seam": 4.005,
+     "error": 2.664,
+     "sharpness": 0.272,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -4767,23 +4767,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.364,
-     "error": 1.757,
-     "sharpness": 0.568,
+     "seam": 2.316,
+     "error": 1.823,
+     "sharpness": 0.555,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.365,
-     "error": 1.903,
-     "sharpness": 0.681,
+     "seam": 2.415,
+     "error": 2.086,
+     "sharpness": 0.673,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.297,
-     "error": 1.047,
-     "sharpness": 0.614,
+     "seam": 2.267,
+     "error": 1.089,
+     "sharpness": 0.604,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -4832,23 +4832,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.649,
-     "error": 4.322,
-     "sharpness": 0.336,
+     "seam": 2.63,
+     "error": 4.529,
+     "sharpness": 0.311,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.376,
-     "error": 2.201,
-     "sharpness": 0.455,
+     "seam": 2.333,
+     "error": 2.386,
+     "sharpness": 0.438,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.296,
-     "error": 1.53,
-     "sharpness": 0.41,
+     "seam": 2.176,
+     "error": 1.583,
+     "sharpness": 0.39,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -4897,23 +4897,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.014,
-     "error": 6.999,
-     "sharpness": 0.232,
+     "seam": 3.174,
+     "error": 7.343,
+     "sharpness": 0.201,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.393,
-     "error": 2.721,
-     "sharpness": 0.32,
+     "seam": 2.227,
+     "error": 2.894,
+     "sharpness": 0.294,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.297,
-     "error": 2.154,
-     "sharpness": 0.293,
+     "seam": 2.059,
+     "error": 2.227,
+     "sharpness": 0.263,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -4962,23 +4962,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.846,
-     "error": 0.782,
-     "sharpness": 0.609,
+     "seam": 1.685,
+     "error": 0.816,
+     "sharpness": 0.574,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.94,
-     "error": 0.727,
-     "sharpness": 0.739,
+     "seam": 1.959,
+     "error": 0.785,
+     "sharpness": 0.72,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.896,
-     "error": 0.647,
-     "sharpness": 0.71,
+     "seam": 1.863,
+     "error": 0.646,
+     "sharpness": 0.688,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -5027,23 +5027,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.81,
-     "error": 1.426,
-     "sharpness": 0.383,
+     "seam": 1.483,
+     "error": 1.55,
+     "sharpness": 0.304,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.955,
-     "error": 1.165,
-     "sharpness": 0.534,
+     "seam": 1.934,
+     "error": 1.218,
+     "sharpness": 0.491,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.912,
-     "error": 1.063,
-     "sharpness": 0.51,
+     "seam": 1.827,
+     "error": 1.103,
+     "sharpness": 0.462,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -5092,23 +5092,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.763,
-     "error": 2.072,
-     "sharpness": 0.297,
+     "seam": 1.334,
+     "error": 2.224,
+     "sharpness": 0.182,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.896,
-     "error": 1.558,
-     "sharpness": 0.371,
+     "seam": 1.629,
+     "error": 1.635,
+     "sharpness": 0.291,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.897,
-     "error": 1.561,
-     "sharpness": 0.372,
+     "seam": 1.647,
+     "error": 1.634,
+     "sharpness": 0.293,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -5157,23 +5157,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.382,
-     "error": 0.759,
-     "sharpness": 0.637,
+     "seam": 1.356,
+     "error": 0.79,
+     "sharpness": 0.611,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.424,
-     "error": 0.971,
-     "sharpness": 0.624,
+     "seam": 1.386,
+     "error": 1.006,
+     "sharpness": 0.597,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.425,
-     "error": 0.592,
-     "sharpness": 0.698,
+     "seam": 1.357,
+     "error": 0.613,
+     "sharpness": 0.678,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -5222,23 +5222,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.423,
-     "error": 1.489,
-     "sharpness": 0.427,
+     "seam": 1.341,
+     "error": 1.564,
+     "sharpness": 0.375,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.415,
-     "error": 1.151,
-     "sharpness": 0.481,
+     "seam": 1.332,
+     "error": 1.179,
+     "sharpness": 0.436,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.401,
-     "error": 0.88,
-     "sharpness": 0.525,
+     "seam": 1.304,
+     "error": 0.913,
+     "sharpness": 0.486,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -5287,23 +5287,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.479,
-     "error": 2.254,
-     "sharpness": 0.325,
+     "seam": 1.426,
+     "error": 2.379,
+     "sharpness": 0.259,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.398,
-     "error": 1.419,
-     "sharpness": 0.397,
+     "seam": 1.239,
+     "error": 1.469,
+     "sharpness": 0.338,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.383,
-     "error": 1.287,
-     "sharpness": 0.417,
+     "seam": 1.237,
+     "error": 1.334,
+     "sharpness": 0.362,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -5352,23 +5352,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.004,
-     "error": 1.008,
-     "sharpness": 0.588,
+     "seam": 1.848,
+     "error": 1.034,
+     "sharpness": 0.558,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.101,
-     "error": 1.984,
-     "sharpness": 0.879,
+     "seam": 2.487,
+     "error": 2.174,
+     "sharpness": 0.875,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.986,
-     "error": 0.746,
-     "sharpness": 0.648,
+     "seam": 1.896,
+     "error": 0.755,
+     "sharpness": 0.624,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -5417,23 +5417,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.074,
-     "error": 2.002,
-     "sharpness": 0.342,
+     "seam": 1.795,
+     "error": 2.129,
+     "sharpness": 0.267,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.117,
-     "error": 2.326,
-     "sharpness": 0.539,
+     "seam": 2.375,
+     "error": 2.472,
+     "sharpness": 0.507,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.981,
-     "error": 1.255,
-     "sharpness": 0.415,
+     "seam": 1.771,
+     "error": 1.322,
+     "sharpness": 0.36,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -5482,23 +5482,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.184,
-     "error": 2.947,
-     "sharpness": 0.256,
+     "seam": 1.862,
+     "error": 3.14,
+     "sharpness": 0.14,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.013,
-     "error": 2.065,
-     "sharpness": 0.305,
+     "seam": 1.745,
+     "error": 2.141,
+     "sharpness": 0.218,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.97,
-     "error": 1.85,
-     "sharpness": 0.294,
+     "seam": 1.588,
+     "error": 1.953,
+     "sharpness": 0.201,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -5547,23 +5547,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.252,
-     "error": 0.958,
-     "sharpness": 0.625,
+     "seam": 2.044,
+     "error": 1.044,
+     "sharpness": 0.579,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.346,
-     "error": 0.873,
-     "sharpness": 0.727,
+     "seam": 2.36,
+     "error": 0.943,
+     "sharpness": 0.697,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.322,
-     "error": 0.771,
-     "sharpness": 0.717,
+     "seam": 2.275,
+     "error": 0.842,
+     "sharpness": 0.685,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -5612,23 +5612,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.223,
-     "error": 1.81,
-     "sharpness": 0.397,
+     "seam": 1.775,
+     "error": 1.987,
+     "sharpness": 0.29,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.349,
-     "error": 1.455,
-     "sharpness": 0.519,
+     "seam": 2.304,
+     "error": 1.568,
+     "sharpness": 0.452,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.324,
-     "error": 1.385,
-     "sharpness": 0.506,
+     "seam": 2.206,
+     "error": 1.495,
+     "sharpness": 0.435,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -5677,23 +5677,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.2,
-     "error": 2.577,
-     "sharpness": 0.312,
+     "seam": 1.576,
+     "error": 2.829,
+     "sharpness": 0.152,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.319,
-     "error": 2.141,
-     "sharpness": 0.362,
+     "seam": 1.944,
+     "error": 2.32,
+     "sharpness": 0.242,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.311,
-     "error": 2.082,
-     "sharpness": 0.363,
+     "seam": 1.925,
+     "error": 2.258,
+     "sharpness": 0.243,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -5742,23 +5742,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.834,
-     "error": 0.946,
-     "sharpness": 0.636,
+     "seam": 1.667,
+     "error": 0.974,
+     "sharpness": 0.602,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.923,
-     "error": 1.625,
-     "sharpness": 0.558,
+     "seam": 1.706,
+     "error": 1.692,
+     "sharpness": 0.513,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.835,
-     "error": 0.706,
-     "sharpness": 0.734,
+     "seam": 1.788,
+     "error": 0.741,
+     "sharpness": 0.711,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -5807,23 +5807,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.849,
-     "error": 1.793,
-     "sharpness": 0.393,
+     "seam": 1.454,
+     "error": 1.856,
+     "sharpness": 0.311,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.882,
-     "error": 1.775,
-     "sharpness": 0.41,
+     "seam": 1.553,
+     "error": 1.846,
+     "sharpness": 0.335,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.845,
-     "error": 1.271,
-     "sharpness": 0.516,
+     "seam": 1.687,
+     "error": 1.361,
+     "sharpness": 0.465,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -5872,23 +5872,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.876,
-     "error": 2.593,
-     "sharpness": 0.293,
+     "seam": 1.317,
+     "error": 2.689,
+     "sharpness": 0.164,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.844,
-     "error": 2.138,
-     "sharpness": 0.324,
+     "seam": 1.35,
+     "error": 2.247,
+     "sharpness": 0.216,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.839,
-     "error": 1.946,
-     "sharpness": 0.362,
+     "seam": 1.476,
+     "error": 2.1,
+     "sharpness": 0.272,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -5937,23 +5937,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.014,
-     "error": 0.566,
-     "sharpness": 0.633,
+     "seam": 0.993,
+     "error": 0.598,
+     "sharpness": 0.597,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.233,
-     "error": 1.533,
+     "seam": 1.401,
+     "error": 1.616,
      "sharpness": 0.987,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.095,
-     "error": 0.675,
-     "sharpness": 0.71,
+     "seam": 1.039,
+     "error": 0.658,
+     "sharpness": 0.678,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -6002,23 +6002,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.01,
-     "error": 0.889,
-     "sharpness": 0.474,
+     "seam": 0.93,
+     "error": 0.948,
+     "sharpness": 0.412,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.21,
-     "error": 1.537,
-     "sharpness": 0.725,
+     "seam": 1.308,
+     "error": 1.613,
+     "sharpness": 0.7,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.045,
-     "error": 0.898,
-     "sharpness": 0.561,
+     "seam": 0.966,
+     "error": 0.86,
+     "sharpness": 0.516,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -6067,23 +6067,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.035,
-     "error": 1.268,
-     "sharpness": 0.406,
+     "seam": 0.887,
+     "error": 1.37,
+     "sharpness": 0.328,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.09,
-     "error": 1.236,
-     "sharpness": 0.549,
+     "seam": 1.063,
+     "error": 1.264,
+     "sharpness": 0.505,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.04,
-     "error": 1.033,
-     "sharpness": 0.495,
+     "seam": 0.919,
+     "error": 1.02,
+     "sharpness": 0.431,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -6132,23 +6132,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.206,
-     "error": 1.396,
-     "sharpness": 0.645,
+     "seam": 3.019,
+     "error": 1.448,
+     "sharpness": 0.626,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.967,
-     "error": 4.073,
+     "seam": 4.618,
+     "error": 4.233,
      "sharpness": 0.968,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.234,
-     "error": 0.864,
-     "sharpness": 0.708,
+     "seam": 3.145,
+     "error": 0.897,
+     "sharpness": 0.693,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -6197,23 +6197,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.261,
-     "error": 3.065,
-     "sharpness": 0.394,
+     "seam": 2.931,
+     "error": 3.182,
+     "sharpness": 0.35,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.956,
-     "error": 3.872,
-     "sharpness": 0.67,
+     "seam": 4.461,
+     "error": 4.062,
+     "sharpness": 0.656,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.231,
-     "error": 1.577,
-     "sharpness": 0.493,
+     "seam": 3.055,
+     "error": 1.633,
+     "sharpness": 0.462,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -6262,23 +6262,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.406,
-     "error": 4.754,
-     "sharpness": 0.26,
+     "seam": 3.089,
+     "error": 4.94,
+     "sharpness": 0.187,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.376,
-     "error": 2.944,
-     "sharpness": 0.358,
+     "seam": 3.249,
+     "error": 3.155,
+     "sharpness": 0.309,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.209,
-     "error": 2.505,
-     "sharpness": 0.33,
+     "seam": 2.869,
+     "error": 2.601,
+     "sharpness": 0.275,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -6327,23 +6327,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.093,
-     "error": 2.07,
-     "sharpness": 0.617,
+     "seam": 2.988,
+     "error": 2.185,
+     "sharpness": 0.587,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.302,
-     "error": 3.097,
-     "sharpness": 0.623,
+     "seam": 3.438,
+     "error": 3.362,
+     "sharpness": 0.593,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.118,
-     "error": 0.946,
-     "sharpness": 0.672,
+     "seam": 3.088,
+     "error": 1.0,
+     "sharpness": 0.647,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -6392,23 +6392,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.313,
-     "error": 5.222,
-     "sharpness": 0.396,
+     "seam": 3.324,
+     "error": 5.504,
+     "sharpness": 0.33,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.289,
-     "error": 3.39,
-     "sharpness": 0.449,
+     "seam": 3.359,
+     "error": 3.657,
+     "sharpness": 0.393,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.106,
-     "error": 1.669,
-     "sharpness": 0.477,
+     "seam": 2.967,
+     "error": 1.778,
+     "sharpness": 0.427,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -6457,23 +6457,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.707,
-     "error": 8.434,
-     "sharpness": 0.296,
+     "seam": 3.997,
+     "error": 8.879,
+     "sharpness": 0.205,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.277,
-     "error": 3.997,
-     "sharpness": 0.34,
+     "seam": 3.328,
+     "error": 4.342,
+     "sharpness": 0.259,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.072,
-     "error": 2.696,
-     "sharpness": 0.356,
+     "seam": 2.903,
+     "error": 2.867,
+     "sharpness": 0.279,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -6522,23 +6522,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.856,
-     "error": 0.58,
-     "sharpness": 0.628,
+     "seam": 0.885,
+     "error": 0.626,
+     "sharpness": 0.599,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.988,
-     "error": 1.241,
-     "sharpness": 1.058,
+     "seam": 1.218,
+     "error": 1.217,
+     "sharpness": 1.062,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.899,
-     "error": 0.751,
-     "sharpness": 0.677,
+     "seam": 0.94,
+     "error": 0.848,
+     "sharpness": 0.656,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -6587,23 +6587,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.864,
-     "error": 0.845,
-     "sharpness": 0.458,
+     "seam": 0.812,
+     "error": 0.903,
+     "sharpness": 0.405,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.95,
-     "error": 1.096,
-     "sharpness": 0.713,
+     "seam": 1.046,
+     "error": 1.124,
+     "sharpness": 0.691,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.873,
-     "error": 0.906,
-     "sharpness": 0.556,
+     "seam": 0.848,
+     "error": 0.95,
+     "sharpness": 0.514,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -6652,23 +6652,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.879,
-     "error": 1.089,
-     "sharpness": 0.386,
+     "seam": 0.787,
+     "error": 1.156,
+     "sharpness": 0.318,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.876,
-     "error": 1.063,
-     "sharpness": 0.531,
+     "seam": 0.839,
+     "error": 1.116,
+     "sharpness": 0.49,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.872,
-     "error": 1.034,
-     "sharpness": 0.469,
+     "seam": 0.808,
+     "error": 1.113,
+     "sharpness": 0.421,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -6717,23 +6717,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.299,
-     "error": 2.121,
-     "sharpness": 0.619,
+     "seam": 2.267,
+     "error": 2.24,
+     "sharpness": 0.601,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.302,
-     "error": 2.332,
-     "sharpness": 0.605,
+     "seam": 2.327,
+     "error": 2.467,
+     "sharpness": 0.586,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.327,
-     "error": 0.779,
-     "sharpness": 0.675,
+     "seam": 2.262,
+     "error": 0.745,
+     "sharpness": 0.66,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -6782,23 +6782,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.587,
-     "error": 5.46,
-     "sharpness": 0.395,
+     "seam": 2.771,
+     "error": 5.765,
+     "sharpness": 0.358,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.305,
-     "error": 2.614,
-     "sharpness": 0.438,
+     "seam": 2.32,
+     "error": 2.746,
+     "sharpness": 0.404,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.309,
-     "error": 1.238,
-     "sharpness": 0.48,
+     "seam": 2.268,
+     "error": 1.282,
+     "sharpness": 0.451,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -6847,23 +6847,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.039,
-     "error": 8.836,
-     "sharpness": 0.292,
+     "seam": 3.548,
+     "error": 9.323,
+     "sharpness": 0.25,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.288,
-     "error": 3.059,
-     "sharpness": 0.337,
+     "seam": 2.336,
+     "error": 3.205,
+     "sharpness": 0.294,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.3,
-     "error": 1.895,
-     "sharpness": 0.362,
+     "seam": 2.261,
+     "error": 1.976,
+     "sharpness": 0.321,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -6912,23 +6912,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.618,
-     "error": 1.137,
-     "sharpness": 0.675,
+     "seam": 3.484,
+     "error": 1.234,
+     "sharpness": 0.64,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.703,
-     "error": 1.204,
-     "sharpness": 0.8,
+     "seam": 3.816,
+     "error": 1.279,
+     "sharpness": 0.782,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.644,
-     "error": 0.589,
-     "sharpness": 0.746,
+     "seam": 3.593,
+     "error": 0.646,
+     "sharpness": 0.721,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -6977,23 +6977,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.645,
-     "error": 2.741,
-     "sharpness": 0.462,
+     "seam": 3.407,
+     "error": 2.991,
+     "sharpness": 0.39,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
      "seam": 3.698,
-     "error": 1.479,
-     "sharpness": 0.605,
+     "error": 1.548,
+     "sharpness": 0.56,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.637,
-     "error": 1.014,
-     "sharpness": 0.574,
+     "seam": 3.458,
+     "error": 1.077,
+     "sharpness": 0.524,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -7042,23 +7042,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.726,
-     "error": 4.405,
-     "sharpness": 0.356,
+     "seam": 3.497,
+     "error": 4.805,
+     "sharpness": 0.258,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.691,
-     "error": 1.964,
-     "sharpness": 0.473,
+     "seam": 3.482,
+     "error": 2.039,
+     "sharpness": 0.403,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.607,
-     "error": 1.612,
-     "sharpness": 0.455,
+     "seam": 3.285,
+     "error": 1.686,
+     "sharpness": 0.381,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -7107,23 +7107,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.171,
-     "error": 1.605,
-     "sharpness": 0.665,
+     "seam": 2.105,
+     "error": 1.697,
+     "sharpness": 0.578,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.308,
-     "error": 2.283,
-     "sharpness": 0.769,
+     "seam": 2.53,
+     "error": 2.428,
+     "sharpness": 0.725,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.153,
-     "error": 0.804,
-     "sharpness": 0.706,
+     "seam": 2.125,
+     "error": 0.842,
+     "sharpness": 0.635,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -7172,23 +7172,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.367,
-     "error": 3.951,
-     "sharpness": 0.502,
+     "seam": 2.467,
+     "error": 4.171,
+     "sharpness": 0.328,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.338,
-     "error": 2.566,
-     "sharpness": 0.587,
+     "seam": 2.479,
+     "error": 2.738,
+     "sharpness": 0.473,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.162,
-     "error": 1.259,
-     "sharpness": 0.554,
+     "seam": 2.035,
+     "error": 1.322,
+     "sharpness": 0.415,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -7237,23 +7237,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.661,
-     "error": 6.344,
-     "sharpness": 0.452,
+     "seam": 3.067,
+     "error": 6.682,
+     "sharpness": 0.252,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.355,
-     "error": 2.971,
-     "sharpness": 0.503,
+     "seam": 2.377,
+     "error": 3.143,
+     "sharpness": 0.332,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.158,
-     "error": 1.87,
-     "sharpness": 0.485,
+     "seam": 1.922,
+     "error": 1.957,
+     "sharpness": 0.295,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -7302,23 +7302,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.495,
-     "error": 0.856,
-     "sharpness": 0.58,
+     "seam": 1.394,
+     "error": 0.919,
+     "sharpness": 0.538,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.602,
-     "error": 5.358,
-     "sharpness": 1.058,
+     "seam": 3.439,
+     "error": 6.156,
+     "sharpness": 1.064,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.536,
-     "error": 0.689,
-     "sharpness": 0.632,
+     "seam": 1.454,
+     "error": 0.709,
+     "sharpness": 0.598,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -7367,23 +7367,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.54,
-     "error": 1.829,
-     "sharpness": 0.358,
+     "seam": 1.33,
+     "error": 2.004,
+     "sharpness": 0.263,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.18,
-     "error": 3.839,
-     "sharpness": 0.539,
+     "seam": 2.603,
+     "error": 4.384,
+     "sharpness": 0.495,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.523,
-     "error": 1.118,
-     "sharpness": 0.417,
+     "seam": 1.371,
+     "error": 1.164,
+     "sharpness": 0.343,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -7432,23 +7432,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.665,
-     "error": 2.78,
-     "sharpness": 0.296,
+     "seam": 1.413,
+     "error": 3.042,
+     "sharpness": 0.168,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.744,
-     "error": 2.485,
-     "sharpness": 0.342,
+     "seam": 1.754,
+     "error": 2.795,
+     "sharpness": 0.246,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.499,
-     "error": 1.53,
-     "sharpness": 0.329,
+     "seam": 1.255,
+     "error": 1.611,
+     "sharpness": 0.223,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -7497,23 +7497,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.685,
-     "error": 0.605,
-     "sharpness": 0.589,
+     "seam": 0.646,
+     "error": 0.592,
+     "sharpness": 0.56,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.811,
-     "error": 1.937,
-     "sharpness": 1.066,
+     "seam": 1.149,
+     "error": 2.31,
+     "sharpness": 1.069,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.695,
-     "error": 0.527,
-     "sharpness": 0.664,
+     "seam": 0.681,
+     "error": 0.442,
+     "sharpness": 0.641,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -7562,23 +7562,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.723,
-     "error": 1.02,
-     "sharpness": 0.388,
+     "seam": 0.604,
+     "error": 0.99,
+     "sharpness": 0.33,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.736,
-     "error": 1.407,
-     "sharpness": 0.579,
+     "seam": 0.881,
+     "error": 1.695,
+     "sharpness": 0.552,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.682,
-     "error": 0.673,
-     "sharpness": 0.475,
+     "seam": 0.61,
+     "error": 0.653,
+     "sharpness": 0.434,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -7627,23 +7627,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.774,
-     "error": 1.401,
-     "sharpness": 0.315,
+     "seam": 0.627,
+     "error": 1.422,
+     "sharpness": 0.234,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.671,
-     "error": 0.987,
-     "sharpness": 0.396,
+     "seam": 0.655,
+     "error": 1.119,
+     "sharpness": 0.333,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.673,
-     "error": 0.798,
-     "sharpness": 0.382,
+     "seam": 0.588,
+     "error": 0.819,
+     "sharpness": 0.325,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -7692,23 +7692,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.108,
-     "error": 1.216,
-     "sharpness": 0.624,
+     "seam": 2.991,
+     "error": 1.304,
+     "sharpness": 0.571,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.093,
-     "error": 6.455,
-     "sharpness": 0.88,
+     "seam": 5.47,
+     "error": 7.16,
+     "sharpness": 0.875,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.119,
-     "error": 0.73,
-     "sharpness": 0.678,
+     "seam": 3.075,
+     "error": 0.82,
+     "sharpness": 0.636,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -7757,23 +7757,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.195,
-     "error": 2.814,
-     "sharpness": 0.425,
+     "seam": 3.116,
+     "error": 3.031,
+     "sharpness": 0.318,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.872,
-     "error": 5.773,
-     "sharpness": 0.603,
+     "seam": 4.904,
+     "error": 6.481,
+     "sharpness": 0.559,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.127,
-     "error": 1.275,
-     "sharpness": 0.491,
+     "seam": 3.011,
+     "error": 1.385,
+     "sharpness": 0.408,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -7822,23 +7822,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.325,
-     "error": 4.415,
-     "sharpness": 0.36,
+     "seam": 3.442,
+     "error": 4.773,
+     "sharpness": 0.235,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.392,
-     "error": 3.447,
-     "sharpness": 0.435,
+     "seam": 3.716,
+     "error": 3.949,
+     "sharpness": 0.339,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.122,
-     "error": 1.843,
-     "sharpness": 0.407,
+     "seam": 2.953,
+     "error": 2.028,
+     "sharpness": 0.294,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -7887,23 +7887,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.539,
-     "error": 0.487,
-     "sharpness": 0.606,
+     "seam": 0.529,
+     "error": 0.489,
+     "sharpness": 0.573,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.583,
-     "error": 0.72,
-     "sharpness": 0.934,
+     "seam": 0.683,
+     "error": 0.753,
+     "sharpness": 0.931,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.572,
-     "error": 0.498,
-     "sharpness": 0.684,
+     "seam": 0.553,
+     "error": 0.506,
+     "sharpness": 0.659,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -7952,23 +7952,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.541,
-     "error": 0.672,
-     "sharpness": 0.41,
+     "seam": 0.455,
+     "error": 0.697,
+     "sharpness": 0.345,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.59,
-     "error": 0.788,
-     "sharpness": 0.625,
+     "seam": 0.624,
+     "error": 0.825,
+     "sharpness": 0.59,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.545,
-     "error": 0.637,
-     "sharpness": 0.521,
+     "seam": 0.48,
+     "error": 0.656,
+     "sharpness": 0.476,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -8017,23 +8017,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.555,
-     "error": 0.844,
-     "sharpness": 0.337,
+     "seam": 0.451,
+     "error": 0.882,
+     "sharpness": 0.249,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.543,
-     "error": 0.875,
-     "sharpness": 0.436,
+     "seam": 0.489,
+     "error": 0.901,
+     "sharpness": 0.378,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.538,
-     "error": 0.813,
-     "sharpness": 0.41,
+     "seam": 0.453,
+     "error": 0.862,
+     "sharpness": 0.347,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -8082,23 +8082,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 8.7,
-     "error": 1.799,
-     "sharpness": 0.692,
+     "seam": 8.348,
+     "error": 2.19,
+     "sharpness": 0.604,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 9.131,
-     "error": 2.425,
-     "sharpness": 0.88,
+     "seam": 9.66,
+     "error": 2.905,
+     "sharpness": 0.849,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 8.909,
-     "error": 1.025,
-     "sharpness": 0.748,
+     "seam": 8.872,
+     "error": 1.167,
+     "sharpness": 0.68,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -8147,23 +8147,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 8.58,
-     "error": 4.377,
-     "sharpness": 0.516,
+     "seam": 7.882,
+     "error": 5.356,
+     "sharpness": 0.344,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 9.093,
-     "error": 2.89,
-     "sharpness": 0.675,
+     "seam": 9.447,
+     "error": 3.545,
+     "sharpness": 0.581,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 8.895,
-     "error": 1.875,
-     "sharpness": 0.598,
+     "seam": 8.73,
+     "error": 2.187,
+     "sharpness": 0.466,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -8212,23 +8212,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 8.578,
-     "error": 7.18,
-     "sharpness": 0.45,
+     "seam": 7.782,
+     "error": 8.823,
+     "sharpness": 0.259,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 8.982,
-     "error": 3.582,
-     "sharpness": 0.546,
+     "seam": 8.903,
+     "error": 4.311,
+     "sharpness": 0.392,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 8.876,
-     "error": 3.106,
-     "sharpness": 0.509,
+     "seam": 8.552,
+     "error": 3.633,
+     "sharpness": 0.33,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -8277,23 +8277,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.907,
-     "error": 1.102,
-     "sharpness": 0.646,
+     "seam": 1.87,
+     "error": 1.304,
+     "sharpness": 0.544,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.864,
-     "error": 5.081,
-     "sharpness": 1.037,
+     "seam": 4.489,
+     "error": 5.818,
+     "sharpness": 1.066,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.965,
-     "error": 0.797,
-     "sharpness": 0.682,
+     "seam": 1.943,
+     "error": 0.867,
+     "sharpness": 0.595,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -8342,23 +8342,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.929,
-     "error": 2.464,
-     "sharpness": 0.498,
+     "seam": 2.002,
+     "error": 2.989,
+     "sharpness": 0.312,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.757,
-     "error": 4.436,
-     "sharpness": 0.704,
+     "seam": 4.073,
+     "error": 5.075,
+     "sharpness": 0.647,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.948,
-     "error": 1.15,
-     "sharpness": 0.537,
+     "seam": 1.881,
+     "error": 1.3,
+     "sharpness": 0.376,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -8407,23 +8407,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.03,
-     "error": 3.82,
-     "sharpness": 0.458,
+     "seam": 2.352,
+     "error": 4.656,
+     "sharpness": 0.26,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.314,
-     "error": 2.862,
-     "sharpness": 0.521,
+     "seam": 2.954,
+     "error": 3.366,
+     "sharpness": 0.365,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.941,
-     "error": 1.527,
-     "sharpness": 0.483,
+     "seam": 1.894,
+     "error": 1.772,
+     "sharpness": 0.272,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -8472,23 +8472,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.89,
-     "error": 0.846,
-     "sharpness": 0.521,
+     "seam": 0.864,
+     "error": 0.866,
+     "sharpness": 0.474,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.887,
-     "error": 0.755,
-     "sharpness": 0.555,
+     "seam": 0.873,
+     "error": 0.784,
+     "sharpness": 0.514,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.88,
-     "error": 0.809,
-     "sharpness": 0.57,
+     "seam": 0.865,
+     "error": 0.827,
+     "sharpness": 0.53,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -8537,23 +8537,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.059,
-     "error": 1.53,
-     "sharpness": 0.349,
+     "seam": 1.03,
+     "error": 1.598,
+     "sharpness": 0.26,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.864,
-     "error": 1.013,
-     "sharpness": 0.398,
+     "seam": 0.805,
+     "error": 1.062,
+     "sharpness": 0.326,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.865,
-     "error": 1.019,
-     "sharpness": 0.4,
+     "seam": 0.801,
+     "error": 1.083,
+     "sharpness": 0.328,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -8602,23 +8602,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.285,
-     "error": 2.184,
-     "sharpness": 0.307,
+     "seam": 1.278,
+     "error": 2.281,
+     "sharpness": 0.201,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.852,
-     "error": 1.234,
-     "sharpness": 0.344,
+     "seam": 0.745,
+     "error": 1.287,
+     "sharpness": 0.254,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.869,
-     "error": 1.263,
-     "sharpness": 0.345,
+     "seam": 0.763,
+     "error": 1.295,
+     "sharpness": 0.258,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -8667,23 +8667,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.82,
-     "error": 0.731,
-     "sharpness": 0.554,
+     "seam": 0.77,
+     "error": 0.784,
+     "sharpness": 0.423,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.802,
-     "error": 0.809,
-     "sharpness": 0.839,
+     "seam": 1.008,
+     "error": 0.938,
+     "sharpness": 0.806,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.879,
-     "error": 0.781,
-     "sharpness": 0.63,
+     "seam": 0.906,
+     "error": 0.888,
+     "sharpness": 0.533,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -8732,23 +8732,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.786,
-     "error": 0.977,
-     "sharpness": 0.439,
+     "seam": 0.685,
+     "error": 1.099,
+     "sharpness": 0.219,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.84,
-     "error": 1.03,
-     "sharpness": 0.517,
+     "seam": 0.863,
+     "error": 1.184,
+     "sharpness": 0.368,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.896,
-     "error": 1.003,
-     "sharpness": 0.482,
+     "seam": 0.838,
+     "error": 1.126,
+     "sharpness": 0.308,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -8797,23 +8797,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.801,
-     "error": 1.162,
-     "sharpness": 0.418,
+     "seam": 0.639,
+     "error": 1.335,
+     "sharpness": 0.164,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.874,
-     "error": 1.211,
-     "sharpness": 0.441,
+     "seam": 0.827,
+     "error": 1.397,
+     "sharpness": 0.233,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.872,
-     "error": 1.18,
-     "sharpness": 0.436,
+     "seam": 0.768,
+     "error": 1.333,
+     "sharpness": 0.214,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -8862,23 +8862,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.906,
-     "error": 0.718,
-     "sharpness": 0.517,
+     "seam": 0.91,
+     "error": 0.764,
+     "sharpness": 0.448,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.358,
-     "error": 2.124,
-     "sharpness": 0.78,
+     "seam": 1.663,
+     "error": 2.39,
+     "sharpness": 0.76,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.927,
-     "error": 0.727,
-     "sharpness": 0.553,
+     "seam": 0.923,
+     "error": 0.835,
+     "sharpness": 0.494,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -8927,23 +8927,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.991,
-     "error": 1.252,
-     "sharpness": 0.369,
+     "seam": 1.015,
+     "error": 1.35,
+     "sharpness": 0.251,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.303,
-     "error": 2.169,
-     "sharpness": 0.484,
+     "seam": 1.581,
+     "error": 2.412,
+     "sharpness": 0.414,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.906,
-     "error": 0.896,
-     "sharpness": 0.408,
+     "seam": 0.858,
+     "error": 0.934,
+     "sharpness": 0.308,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -8992,23 +8992,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.129,
-     "error": 1.765,
-     "sharpness": 0.339,
+     "seam": 1.225,
+     "error": 1.905,
+     "sharpness": 0.207,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.958,
-     "error": 1.274,
-     "sharpness": 0.385,
+     "seam": 0.988,
+     "error": 1.437,
+     "sharpness": 0.275,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.876,
-     "error": 1.054,
-     "sharpness": 0.364,
+     "seam": 0.848,
+     "error": 1.094,
+     "sharpness": 0.249,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -9057,23 +9057,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.507,
-     "error": 2.202,
-     "sharpness": 0.67,
+     "seam": 4.539,
+     "error": 2.34,
+     "sharpness": 0.634,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.631,
-     "error": 1.39,
-     "sharpness": 0.711,
+     "seam": 4.686,
+     "error": 1.486,
+     "sharpness": 0.681,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.6,
-     "error": 0.813,
-     "sharpness": 0.729,
+     "seam": 4.579,
+     "error": 0.865,
+     "sharpness": 0.701,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -9122,23 +9122,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.614,
-     "error": 5.544,
-     "sharpness": 0.48,
+     "seam": 5.156,
+     "error": 5.918,
+     "sharpness": 0.414,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.65,
-     "error": 1.886,
-     "sharpness": 0.567,
+     "seam": 4.693,
+     "error": 2.014,
+     "sharpness": 0.514,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.616,
-     "error": 1.485,
-     "sharpness": 0.58,
+     "seam": 4.592,
+     "error": 1.578,
+     "sharpness": 0.529,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -9187,23 +9187,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.894,
-     "error": 9.018,
-     "sharpness": 0.376,
+     "seam": 6.245,
+     "error": 9.643,
+     "sharpness": 0.309,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.668,
-     "error": 2.762,
-     "sharpness": 0.452,
+     "seam": 4.77,
+     "error": 2.972,
+     "sharpness": 0.372,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.633,
-     "error": 2.506,
-     "sharpness": 0.46,
+     "seam": 4.679,
+     "error": 2.69,
+     "sharpness": 0.384,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -9252,23 +9252,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.897,
-     "error": 0.722,
-     "sharpness": 0.515,
+     "seam": 0.838,
+     "error": 0.757,
+     "sharpness": 0.452,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.93,
-     "error": 0.861,
-     "sharpness": 0.602,
+     "seam": 0.942,
+     "error": 0.944,
+     "sharpness": 0.557,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.907,
-     "error": 0.714,
-     "sharpness": 0.562,
+     "seam": 0.883,
+     "error": 0.715,
+     "sharpness": 0.507,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -9317,23 +9317,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.924,
-     "error": 1.314,
-     "sharpness": 0.362,
+     "seam": 0.852,
+     "error": 1.421,
+     "sharpness": 0.249,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.931,
-     "error": 1.068,
-     "sharpness": 0.422,
+     "seam": 0.922,
+     "error": 1.144,
+     "sharpness": 0.336,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.936,
-     "error": 0.889,
-     "sharpness": 0.404,
+     "seam": 0.87,
+     "error": 0.92,
+     "sharpness": 0.311,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -9382,23 +9382,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.98,
-     "error": 1.85,
-     "sharpness": 0.333,
+     "seam": 0.956,
+     "error": 2.02,
+     "sharpness": 0.203,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.942,
-     "error": 1.208,
-     "sharpness": 0.381,
+     "seam": 0.864,
+     "error": 1.304,
+     "sharpness": 0.277,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.921,
-     "error": 1.078,
-     "sharpness": 0.369,
+     "seam": 0.82,
+     "error": 1.145,
+     "sharpness": 0.263,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -9447,23 +9447,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.697,
-     "error": 2.344,
-     "sharpness": 0.621,
+     "seam": 4.53,
+     "error": 2.415,
+     "sharpness": 0.596,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 5.031,
-     "error": 4.084,
-     "sharpness": 0.612,
+     "seam": 5.189,
+     "error": 4.33,
+     "sharpness": 0.587,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.628,
-     "error": 0.954,
-     "sharpness": 0.677,
+     "seam": 4.545,
+     "error": 0.975,
+     "sharpness": 0.658,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -9512,23 +9512,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.995,
-     "error": 5.813,
-     "sharpness": 0.39,
+     "seam": 4.791,
+     "error": 5.988,
+     "sharpness": 0.337,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 5.021,
-     "error": 4.528,
-     "sharpness": 0.438,
+     "seam": 5.096,
+     "error": 4.811,
+     "sharpness": 0.392,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.59,
-     "error": 1.724,
-     "sharpness": 0.477,
+     "seam": 4.414,
+     "error": 1.79,
+     "sharpness": 0.438,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -9577,23 +9577,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 5.372,
-     "error": 9.313,
-     "sharpness": 0.279,
+     "seam": 5.333,
+     "error": 9.592,
+     "sharpness": 0.204,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.942,
-     "error": 5.208,
-     "sharpness": 0.326,
+     "seam": 4.852,
+     "error": 5.55,
+     "sharpness": 0.259,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.498,
-     "error": 2.761,
-     "sharpness": 0.347,
+     "seam": 4.172,
+     "error": 2.881,
+     "sharpness": 0.286,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -9642,23 +9642,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.565,
-     "error": 0.939,
-     "sharpness": 0.693,
+     "seam": 2.397,
+     "error": 1.011,
+     "sharpness": 0.625,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.979,
-     "error": 1.908,
-     "sharpness": 0.839,
+     "seam": 3.48,
+     "error": 2.14,
+     "sharpness": 0.809,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.612,
-     "error": 0.658,
-     "sharpness": 0.767,
+     "seam": 2.586,
+     "error": 0.708,
+     "sharpness": 0.72,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -9707,23 +9707,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.575,
-     "error": 1.916,
-     "sharpness": 0.502,
+     "seam": 2.231,
+     "error": 2.111,
+     "sharpness": 0.361,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.863,
-     "error": 1.841,
-     "sharpness": 0.648,
+     "seam": 3.186,
+     "error": 2.05,
+     "sharpness": 0.569,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.605,
-     "error": 1.139,
-     "sharpness": 0.603,
+     "seam": 2.533,
+     "error": 1.267,
+     "sharpness": 0.508,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -9772,23 +9772,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.631,
-     "error": 2.916,
-     "sharpness": 0.422,
+     "seam": 2.215,
+     "error": 3.221,
+     "sharpness": 0.234,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.641,
-     "error": 1.919,
-     "sharpness": 0.497,
+     "seam": 2.584,
+     "error": 2.111,
+     "sharpness": 0.354,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.592,
-     "error": 1.82,
-     "sharpness": 0.492,
+     "seam": 2.423,
+     "error": 2.004,
+     "sharpness": 0.352,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -9837,23 +9837,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.184,
-     "error": 1.298,
-     "sharpness": 0.664,
+     "seam": 3.886,
+     "error": 1.395,
+     "sharpness": 0.632,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.265,
-     "error": 1.165,
-     "sharpness": 0.756,
+     "seam": 4.312,
+     "error": 1.263,
+     "sharpness": 0.735,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.231,
-     "error": 0.816,
-     "sharpness": 0.752,
+     "seam": 4.157,
+     "error": 0.865,
+     "sharpness": 0.731,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -9902,23 +9902,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.15,
-     "error": 2.844,
-     "sharpness": 0.432,
+     "seam": 3.541,
+     "error": 3.087,
+     "sharpness": 0.362,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.258,
-     "error": 1.792,
-     "sharpness": 0.57,
+     "seam": 4.147,
+     "error": 1.915,
+     "sharpness": 0.527,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.231,
-     "error": 1.553,
-     "sharpness": 0.566,
+     "seam": 4.01,
+     "error": 1.646,
+     "sharpness": 0.523,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -9967,23 +9967,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 4.146,
-     "error": 4.448,
-     "sharpness": 0.313,
+     "seam": 3.36,
+     "error": 4.833,
+     "sharpness": 0.207,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 4.223,
-     "error": 2.771,
-     "sharpness": 0.413,
+     "seam": 3.81,
+     "error": 2.913,
+     "sharpness": 0.342,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 4.198,
-     "error": 2.61,
-     "sharpness": 0.415,
+     "seam": 3.711,
+     "error": 2.751,
+     "sharpness": 0.345,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -10032,23 +10032,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 5.402,
-     "error": 1.576,
-     "sharpness": 0.66,
+     "seam": 4.941,
+     "error": 1.635,
+     "sharpness": 0.64,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 5.513,
-     "error": 1.17,
-     "sharpness": 0.745,
+     "seam": 5.41,
+     "error": 1.22,
+     "sharpness": 0.731,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 5.512,
-     "error": 0.927,
-     "sharpness": 0.751,
+     "seam": 5.401,
+     "error": 0.969,
+     "sharpness": 0.738,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -10097,23 +10097,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 5.311,
-     "error": 3.58,
-     "sharpness": 0.414,
+     "seam": 4.319,
+     "error": 3.73,
+     "sharpness": 0.367,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 5.528,
-     "error": 1.978,
-     "sharpness": 0.554,
+     "seam": 5.221,
+     "error": 2.029,
+     "sharpness": 0.524,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 5.529,
-     "error": 1.802,
-     "sharpness": 0.56,
+     "seam": 5.22,
+     "error": 1.859,
+     "sharpness": 0.531,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -10162,23 +10162,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 5.239,
-     "error": 5.626,
-     "sharpness": 0.273,
+     "seam": 3.897,
+     "error": 5.855,
+     "sharpness": 0.195,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 5.506,
-     "error": 3.184,
-     "sharpness": 0.388,
+     "seam": 4.805,
+     "error": 3.267,
+     "sharpness": 0.339,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 5.503,
-     "error": 3.052,
-     "sharpness": 0.39,
+     "seam": 4.785,
+     "error": 3.149,
+     "sharpness": 0.341,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -10227,23 +10227,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.462,
-     "error": 1.23,
-     "sharpness": 0.669,
+     "seam": 2.343,
+     "error": 1.275,
+     "sharpness": 0.651,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.592,
-     "error": 1.157,
-     "sharpness": 0.79,
+     "seam": 2.64,
+     "error": 1.205,
+     "sharpness": 0.78,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.509,
-     "error": 0.839,
-     "sharpness": 0.735,
+     "seam": 2.423,
+     "error": 0.821,
+     "sharpness": 0.721,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -10292,23 +10292,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.516,
-     "error": 2.838,
-     "sharpness": 0.441,
+     "seam": 2.347,
+     "error": 2.951,
+     "sharpness": 0.404,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.608,
-     "error": 1.551,
-     "sharpness": 0.588,
+     "seam": 2.551,
+     "error": 1.617,
+     "sharpness": 0.564,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.511,
-     "error": 1.272,
-     "sharpness": 0.55,
+     "seam": 2.363,
+     "error": 1.303,
+     "sharpness": 0.523,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -10357,23 +10357,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.658,
-     "error": 4.489,
-     "sharpness": 0.32,
+     "seam": 2.531,
+     "error": 4.679,
+     "sharpness": 0.273,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 2.615,
-     "error": 2.168,
-     "sharpness": 0.445,
+     "seam": 2.426,
+     "error": 2.238,
+     "sharpness": 0.408,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 2.509,
-     "error": 1.91,
-     "sharpness": 0.42,
+     "seam": 2.227,
+     "error": 1.979,
+     "sharpness": 0.379,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -10422,23 +10422,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.68,
-     "error": 0.408,
-     "sharpness": 0.651,
+     "seam": 0.624,
+     "error": 0.417,
+     "sharpness": 0.613,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.722,
-     "error": 0.467,
-     "sharpness": 0.795,
+     "seam": 0.724,
+     "error": 0.478,
+     "sharpness": 0.78,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.717,
-     "error": 0.418,
-     "sharpness": 0.761,
+     "seam": 0.665,
+     "error": 0.433,
+     "sharpness": 0.737,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -10487,23 +10487,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.677,
-     "error": 0.644,
-     "sharpness": 0.463,
+     "seam": 0.533,
+     "error": 0.687,
+     "sharpness": 0.389,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.721,
-     "error": 0.633,
-     "sharpness": 0.628,
+     "seam": 0.716,
+     "error": 0.655,
+     "sharpness": 0.59,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.727,
-     "error": 0.583,
-     "sharpness": 0.596,
+     "seam": 0.656,
+     "error": 0.599,
+     "sharpness": 0.555,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -10552,23 +10552,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 0.68,
-     "error": 0.897,
-     "sharpness": 0.388,
+     "seam": 0.49,
+     "error": 0.965,
+     "sharpness": 0.293,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 0.714,
-     "error": 0.821,
-     "sharpness": 0.514,
+     "seam": 0.595,
+     "error": 0.863,
+     "sharpness": 0.458,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 0.703,
-     "error": 0.786,
-     "sharpness": 0.489,
+     "seam": 0.568,
+     "error": 0.835,
+     "sharpness": 0.427,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -10617,23 +10617,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.354,
-     "error": 0.969,
-     "sharpness": 0.662,
+     "seam": 3.212,
+     "error": 1.043,
+     "sharpness": 0.595,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.666,
-     "error": 1.929,
-     "sharpness": 0.864,
+     "seam": 4.018,
+     "error": 2.086,
+     "sharpness": 0.841,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.405,
-     "error": 0.688,
-     "sharpness": 0.73,
+     "seam": 3.388,
+     "error": 0.74,
+     "sharpness": 0.679,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -10682,23 +10682,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.355,
-     "error": 2.061,
-     "sharpness": 0.458,
+     "seam": 3.065,
+     "error": 2.227,
+     "sharpness": 0.313,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.7,
-     "error": 2.29,
-     "sharpness": 0.611,
+     "seam": 3.964,
+     "error": 2.471,
+     "sharpness": 0.53,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.403,
-     "error": 1.151,
-     "sharpness": 0.539,
+     "seam": 3.339,
+     "error": 1.258,
+     "sharpness": 0.432,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -10747,23 +10747,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.407,
-     "error": 3.15,
-     "sharpness": 0.387,
+     "seam": 3.082,
+     "error": 3.414,
+     "sharpness": 0.191,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.536,
-     "error": 2.061,
-     "sharpness": 0.44,
+     "seam": 3.43,
+     "error": 2.254,
+     "sharpness": 0.286,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.418,
-     "error": 1.68,
-     "sharpness": 0.431,
+     "seam": 3.207,
+     "error": 1.855,
+     "sharpness": 0.269,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -10812,23 +10812,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.717,
-     "error": 1.818,
-     "sharpness": 0.579,
+     "seam": 1.678,
+     "error": 1.874,
+     "sharpness": 0.56,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.761,
-     "error": 2.154,
-     "sharpness": 0.565,
+     "seam": 1.745,
+     "error": 2.214,
+     "sharpness": 0.546,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.7,
-     "error": 1.114,
-     "sharpness": 0.64,
+     "seam": 1.661,
+     "error": 1.154,
+     "sharpness": 0.625,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -10877,23 +10877,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.036,
-     "error": 4.296,
-     "sharpness": 0.314,
+     "seam": 2.109,
+     "error": 4.423,
+     "sharpness": 0.267,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.729,
-     "error": 2.59,
-     "sharpness": 0.354,
+     "seam": 1.659,
+     "error": 2.668,
+     "sharpness": 0.314,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.712,
-     "error": 2.075,
-     "sharpness": 0.392,
+     "seam": 1.646,
+     "error": 2.15,
+     "sharpness": 0.357,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -10942,23 +10942,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 2.443,
-     "error": 6.699,
-     "sharpness": 0.208,
+     "seam": 2.735,
+     "error": 6.916,
+     "sharpness": 0.128,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.708,
-     "error": 3.269,
-     "sharpness": 0.239,
+     "seam": 1.605,
+     "error": 3.383,
+     "sharpness": 0.171,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.747,
-     "error": 3.141,
-     "sharpness": 0.253,
+     "seam": 1.658,
+     "error": 3.256,
+     "sharpness": 0.19,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -11007,23 +11007,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.093,
-     "error": 2.026,
-     "sharpness": 0.69,
+     "seam": 2.771,
+     "error": 2.206,
+     "sharpness": 0.608,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.102,
-     "error": 2.002,
-     "sharpness": 0.766,
+     "seam": 2.91,
+     "error": 2.128,
+     "sharpness": 0.707,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.085,
-     "error": 1.452,
-     "sharpness": 0.778,
+     "seam": 2.958,
+     "error": 1.582,
+     "sharpness": 0.724,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -11072,23 +11072,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.206,
-     "error": 4.243,
-     "sharpness": 0.481,
+     "seam": 2.832,
+     "error": 4.62,
+     "sharpness": 0.286,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.214,
-     "error": 3.249,
-     "sharpness": 0.574,
+     "seam": 2.928,
+     "error": 3.541,
+     "sharpness": 0.437,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.188,
-     "error": 2.911,
-     "sharpness": 0.57,
+     "seam": 2.909,
+     "error": 3.196,
+     "sharpness": 0.432,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -11137,23 +11137,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.36,
-     "error": 6.235,
-     "sharpness": 0.414,
+     "seam": 3.185,
+     "error": 6.749,
+     "sharpness": 0.136,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.285,
-     "error": 4.699,
-     "sharpness": 0.442,
+     "seam": 2.978,
+     "error": 5.153,
+     "sharpness": 0.206,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.273,
-     "error": 4.475,
-     "sharpness": 0.441,
+     "seam": 2.949,
+     "error": 4.931,
+     "sharpness": 0.204,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -11202,23 +11202,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 5.371,
-     "error": 1.231,
-     "sharpness": 0.625,
+     "seam": 4.849,
+     "error": 1.361,
+     "sharpness": 0.579,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 5.918,
-     "error": 4.385,
-     "sharpness": 1.115,
+     "seam": 8.378,
+     "error": 5.047,
+     "sharpness": 1.135,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 5.398,
-     "error": 0.901,
-     "sharpness": 0.701,
+     "seam": 5.264,
+     "error": 0.991,
+     "sharpness": 0.668,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -11267,23 +11267,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 5.391,
-     "error": 2.526,
-     "sharpness": 0.398,
+     "seam": 4.283,
+     "error": 2.827,
+     "sharpness": 0.291,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 5.663,
-     "error": 2.799,
-     "sharpness": 0.6,
+     "seam": 6.353,
+     "error": 3.126,
+     "sharpness": 0.554,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 5.429,
-     "error": 1.72,
-     "sharpness": 0.488,
+     "seam": 5.005,
+     "error": 1.955,
+     "sharpness": 0.413,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -11332,23 +11332,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 5.418,
-     "error": 3.735,
-     "sharpness": 0.317,
+     "seam": 3.851,
+     "error": 4.195,
+     "sharpness": 0.173,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 5.464,
-     "error": 2.664,
-     "sharpness": 0.366,
+     "seam": 4.585,
+     "error": 3.192,
+     "sharpness": 0.246,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 5.453,
-     "error": 2.659,
-     "sharpness": 0.364,
+     "seam": 4.528,
+     "error": 3.164,
+     "sharpness": 0.244,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -11397,23 +11397,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.696,
-     "error": 0.744,
-     "sharpness": 0.587,
+     "seam": 1.534,
+     "error": 0.798,
+     "sharpness": 0.548,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.819,
-     "error": 1.323,
-     "sharpness": 0.911,
+     "seam": 2.146,
+     "error": 1.395,
+     "sharpness": 0.907,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.721,
-     "error": 0.652,
-     "sharpness": 0.658,
+     "seam": 1.622,
+     "error": 0.676,
+     "sharpness": 0.628,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -11462,23 +11462,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.68,
-     "error": 1.296,
-     "sharpness": 0.371,
+     "seam": 1.292,
+     "error": 1.389,
+     "sharpness": 0.281,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.785,
-     "error": 1.298,
-     "sharpness": 0.575,
+     "seam": 1.852,
+     "error": 1.363,
+     "sharpness": 0.537,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.711,
-     "error": 1.004,
-     "sharpness": 0.459,
+     "seam": 1.473,
+     "error": 1.058,
+     "sharpness": 0.397,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -11527,23 +11527,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 1.672,
-     "error": 1.839,
-     "sharpness": 0.298,
+     "seam": 1.142,
+     "error": 1.959,
+     "sharpness": 0.171,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 1.722,
-     "error": 1.485,
-     "sharpness": 0.362,
+     "seam": 1.354,
+     "error": 1.569,
+     "sharpness": 0.273,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 1.709,
-     "error": 1.472,
-     "sharpness": 0.354,
+     "seam": 1.292,
+     "error": 1.56,
+     "sharpness": 0.261,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -11592,23 +11592,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.527,
-     "error": 1.646,
-     "sharpness": 0.597,
+     "seam": 3.3,
+     "error": 1.74,
+     "sharpness": 0.571,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.595,
-     "error": 1.345,
-     "sharpness": 0.691,
+     "seam": 3.602,
+     "error": 1.427,
+     "sharpness": 0.674,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.574,
-     "error": 1.23,
-     "sharpness": 0.677,
+     "seam": 3.508,
+     "error": 1.3,
+     "sharpness": 0.658,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -11657,23 +11657,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.534,
-     "error": 3.471,
-     "sharpness": 0.342,
+     "seam": 3.158,
+     "error": 3.667,
+     "sharpness": 0.274,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.634,
-     "error": 2.472,
-     "sharpness": 0.453,
+     "seam": 3.509,
+     "error": 2.635,
+     "sharpness": 0.41,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.595,
-     "error": 2.347,
-     "sharpness": 0.439,
+     "seam": 3.399,
+     "error": 2.495,
+     "sharpness": 0.394,
      "changed_outside": 0,
      "model_scale": 1.0
     }
@@ -11722,23 +11722,23 @@
      "model_scale": 1.0
     },
     "crop, Poisson": {
-     "seam": 3.592,
-     "error": 5.173,
-     "sharpness": 0.245,
+     "seam": 3.192,
+     "error": 5.472,
+     "sharpness": 0.134,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, fill-to-ring, Poisson": {
-     "seam": 3.64,
-     "error": 3.708,
-     "sharpness": 0.307,
+     "seam": 3.239,
+     "error": 3.961,
+     "sharpness": 0.229,
      "changed_outside": 0,
      "model_scale": 1.0
     },
     "crop, ring-to-ring, Poisson": {
-     "seam": 3.596,
-     "error": 3.612,
-     "sharpness": 0.301,
+     "seam": 3.17,
+     "error": 3.847,
+     "sharpness": 0.221,
      "changed_outside": 0,
      "model_scale": 1.0
     }
