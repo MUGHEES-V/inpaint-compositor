@@ -198,7 +198,7 @@ December 2026, Windows 11, Python 3.12.10, NumPy 2.5.5, OpenCV 5.1.0, Pillow 13.
 - `python tools/mutants.py`: 32 of 32 caught.
 - `tools/benchmark.py` twice on the ten photos, 180 cases each time, about 20 minutes a run. The first run showed that the ring correction was the better default, and I changed the default from it. Then I found the blend bug described above, fixed it and ran the benchmark again. Every figure on this page is from the second run, in [`results/benchmark.json`](results/benchmark.json). The first run's file is the earlier version of that file in the history. The seven ways of compositing were in both runs, and the damage levels and the masks did not change between them.
 - `tools/demo.py` on two photos. Its first run used a 4 megapixel limit and narrower masks and came out smeared both ways. I widened the masks to cover the shadows and reflections and set the limit to LaMa's. After the blend fix I ran it once more, with the tray's mask made a little taller to cover the jars' reflections. The figures above are from that run, in [`results/demo.json`](results/demo.json).
-- The workflow runs the tests and the mutation script on Python 3.11 and 3.13 on every push.
+- On GitHub Actions the first push ran the tests and the mutation script on Python 3.11 and on 3.13: 97 passed and 32 of 32 caught on both.
 
 ## Limits
 
