@@ -1,0 +1,30 @@
+[project]
+name = "inpaintcomp"
+version = "0.1.0"
+description = "Remove a brushed object from a photo without leaving a patch: full-resolution crops, colour matching against a ring outside the mask, Poisson blending, and a check that nothing outside the mask changed."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Mughees Ul Haq" }]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.24", "opencv-python-headless>=4.8", "pillow>=10"]
+
+[project.optional-dependencies]
+lama = ["torch>=2.1"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+inpaintcomp = "inpaintcomp.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/MUGHEES-V/inpaint-compositor"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["inpaintcomp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]

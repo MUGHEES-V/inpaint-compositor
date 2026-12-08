@@ -1,0 +1,159 @@
+{
+ "limit_px": 500000,
+ "engine": "lama (big-lama, TorchScript)",
+ "colour_match": "ring-to-ring",
+ "removals": {
+  "room-a.jpg": {
+   "removed": "a vase of flowers on a table",
+   "photo_megapixels": 12.19,
+   "hole_pixels": 277995,
+   "crop": [
+    719,
+    435,
+    2015,
+    2067
+   ],
+   "crop_megapixels": 2.115,
+   "old_way": {
+    "model_scale": 0.2025,
+    "seam": {
+     "mean": 1.396,
+     "p95": 3.783,
+     "pixels": 2016
+    },
+    "pixels_changed_outside_hole": 14017,
+    "fine_detail_in_hole": 2.358,
+    "seconds": 1.83
+   },
+   "crop_pasted": {
+    "model_scale": 0.4815,
+    "seam": {
+     "mean": 1.942,
+     "p95": 4.726,
+     "pixels": 2016
+    },
+    "pixels_changed_outside_hole": 0,
+    "fine_detail_in_hole": 4.217
+   },
+   "this_pipeline": {
+    "model_scale": 0.4815,
+    "seam": {
+     "mean": 1.64,
+     "p95": 5.383,
+     "pixels": 2016
+    },
+    "pixels_changed_outside_hole": 0,
+    "fine_detail_in_hole": 4.423,
+    "seconds": 3.281,
+    "seconds_model": 1.202,
+    "colour": {
+     "how": "ring-to-ring",
+     "target": {
+      "mean_lab": [
+       68.162,
+       2.221,
+       11.294
+      ],
+      "spread_lab": [
+       15.95,
+       8.735,
+       12.139
+      ],
+      "pixels": 55663
+     },
+     "source": {
+      "mean_lab": [
+       68.164,
+       2.22,
+       11.293
+      ],
+      "spread_lab": [
+       15.849,
+       8.726,
+       12.13
+      ],
+      "pixels": 55663
+     },
+     "applied": true
+    }
+   },
+   "fine_detail_around_hole": 8.446
+  },
+  "room-d.jpg": {
+   "removed": "a tray with two jars on a table",
+   "photo_megapixels": 10.06,
+   "hole_pixels": 120935,
+   "crop": [
+    2611,
+    1781,
+    3539,
+    2581
+   ],
+   "crop_megapixels": 0.742,
+   "old_way": {
+    "model_scale": 0.2229,
+    "seam": {
+     "mean": 1.041,
+     "p95": 2.59,
+     "pixels": 1136
+    },
+    "pixels_changed_outside_hole": 5563,
+    "fine_detail_in_hole": 1.521,
+    "seconds": 1.41
+   },
+   "crop_pasted": {
+    "model_scale": 0.8103,
+    "seam": {
+     "mean": 1.379,
+     "p95": 2.915,
+     "pixels": 1136
+    },
+    "pixels_changed_outside_hole": 0,
+    "fine_detail_in_hole": 3.405
+   },
+   "this_pipeline": {
+    "model_scale": 0.8103,
+    "seam": {
+     "mean": 1.192,
+     "p95": 2.887,
+     "pixels": 1136
+    },
+    "pixels_changed_outside_hole": 0,
+    "fine_detail_in_hole": 3.598,
+    "seconds": 1.941,
+    "seconds_model": 1.134,
+    "colour": {
+     "how": "ring-to-ring",
+     "target": {
+      "mean_lab": [
+       35.477,
+       6.222,
+       4.106
+      ],
+      "spread_lab": [
+       9.798,
+       2.061,
+       4.587
+      ],
+      "pixels": 32440
+     },
+     "source": {
+      "mean_lab": [
+       35.479,
+       6.221,
+       4.106
+      ],
+      "spread_lab": [
+       9.762,
+       2.045,
+       4.58
+      ],
+      "pixels": 32440
+     },
+     "applied": true
+    }
+   },
+   "fine_detail_around_hole": 7.791
+  }
+ }
+}
